@@ -1,0 +1,34 @@
+{
+    "GameSettings": {
+        "Scalability": {
+            "Overall": 3,
+            "Shadows": 2,
+            "GlobalIllumination": 3,
+            "AmbientOcclusion": "GTAO",
+            "Reflections": 3,
+            "ResolutionScale": 3,
+            "PostProcessing": 3
+        },
+        "AntiAliasing": {
+            "Method": 3,
+            "MSAASampleCount": 2,
+            "TAABlendFactor": 0.009999999776482582,
+            "FXAASubpixQuality": 1.0,
+            "FXAAEdgeThreshold": 0.06300000101327896,
+            "FXAAEdgeThresholdMin": 0.08330000191926956
+        },
+        "SceneRenderer": {
+            "RenderScale": 0.800000011920929,
+            "ShadowQuality": 2,
+            "GIModeOverride": 2,
+            "AOModeOverride": 2,
+            "EnableDepthPrepass": true,
+            "EnableGPUCulling": true,
+            "EnableSpecularAA": true,
+            "EnableSSR": true,
+            "EnableBloom": true,
+            "SSRIntensity": 1.0,
+            "SSRMaxRoughness": 0.75
+        }
+    }
+}

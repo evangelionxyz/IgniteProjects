@@ -1,0 +1,332 @@
+{
+    "Scene": {
+        "Version": 4096,
+        "Entities": [
+            {
+                "ID": 17778458371634648324,
+                "Name": "Camera",
+                "Type": "Camera",
+                "Parent": 0,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.0,
+                        0.0,
+                        4.050000190734863
+                    ],
+                    "WorldRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "WorldScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ],
+                    "LocalTranslation": [
+                        0.0,
+                        0.0,
+                        4.050000190734863
+                    ],
+                    "LocalRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "LocalScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true
+                },
+                "Camera": {
+                    "ProjectionType": 1,
+                    "AspectRatioPreset": 0,
+                    "OrthoSize": 10.0,
+                    "NearClip": 0.10000000149011612,
+                    "FarClip": 500.0,
+                    "Fov": 45.0,
+                    "Primary": true,
+                    "Lens": {
+                        "EnabledDOF": false,
+                        "FocalLength": 120.0,
+                        "FocalDistance": 5.5,
+                        "FStop": 1.399999976158142,
+                        "FocusRange": 5.0,
+                        "BlurAmount": 1.0
+                    },
+                    "PostProcessing": {
+                        "EnableVignette": false,
+                        "EnableChromAb": false,
+                        "EnableBloom": false,
+                        "EnableSSAO": false,
+                        "DebugSSAO": false,
+                        "BloomIntensity": 1.5,
+                        "BloomThreshold": 0.8500000238418579,
+                        "BloomKnee": 0.5,
+                        "BloomRadius": 1.0,
+                        "BloomIterations": 6,
+                        "VignetteRadius": 1.100000023841858,
+                        "VignetteSoftness": 0.699999988079071,
+                        "VignetteIntensity": 0.800000011920929,
+                        "VignetteColor": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "ChromAbAmount": 0.0010000000474974513,
+                        "ChromAbRadial": 0.10000000149011612,
+                        "AoRadius": 1.2999999523162842,
+                        "AoBias": 0.75,
+                        "AoIntensity": 2.0,
+                        "AoPower": 5.0,
+                        "TAA": false,
+                        "TAABlendFactor": 0.07999999821186066,
+                        "MSAA": false,
+                        "MSAASampleCount": 4,
+                        "TonemapMode": 0
+                    }
+                },
+                "NetworkIdentityComponent": {
+                    "NetId": 0,
+                    "OwnerClient": 0,
+                    "Replicate": true,
+                    "Prefab": ""
+                }
+            },
+            {
+                "ID": 16067142431875891974,
+                "Name": "Player_RuntimeClient",
+                "Type": "Node",
+                "Parent": 0,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.0,
+                        1.0,
+                        -0.4000000059604645
+                    ],
+                    "WorldRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "WorldScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ],
+                    "LocalTranslation": [
+                        0.0,
+                        1.0,
+                        -0.4000000059604645
+                    ],
+                    "LocalRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "LocalScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true
+                },
+                "NetworkIdentityComponent": {
+                    "NetId": 1003,
+                    "OwnerClient": 2,
+                    "Replicate": true,
+                    "Prefab": "Player_RuntimeClient"
+                }
+            },
+            {
+                "ID": 15378089709769754416,
+                "Name": "Sprite",
+                "Type": "Node",
+                "Parent": 0,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "WorldRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "WorldScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ],
+                    "LocalTranslation": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "LocalRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "LocalScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true
+                },
+                "Sprite2D": {
+                    "MaterialHandle": 0,
+                    "Handle": 0,
+                    "Color": [
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0
+                    ],
+                    "TilingFactor": [
+                        1.0,
+                        1.0
+                    ],
+                    "UV0": [
+                        0.0,
+                        1.0
+                    ],
+                    "UV1": [
+                        1.0,
+                        0.0
+                    ],
+                    "FlipX": false,
+                    "FlipY": false
+                }
+            },
+            {
+                "ID": 4486702947686773844,
+                "Name": "Sprite",
+                "Type": "Node",
+                "Parent": 0,
+                "Transform": {
+                    "WorldTranslation": [
+                        -0.45000001788139343,
+                        7.166940463321225e-08,
+                        -4.700000286102295
+                    ],
+                    "WorldRotation": [
+                        7.6244042190865e-09,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "WorldScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ],
+                    "LocalTranslation": [
+                        -0.45000001788139343,
+                        7.166940463321225e-08,
+                        -4.700000286102295
+                    ],
+                    "LocalRotation": [
+                        7.6244042190865e-09,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "LocalScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true
+                },
+                "Sprite2D": {
+                    "MaterialHandle": 0,
+                    "Handle": 0,
+                    "Color": [
+                        1.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "TilingFactor": [
+                        1.0,
+                        1.0
+                    ],
+                    "UV0": [
+                        0.0,
+                        1.0
+                    ],
+                    "UV1": [
+                        1.0,
+                        0.0
+                    ],
+                    "FlipX": false,
+                    "FlipY": false
+                },
+                "Rigidbody": {
+                    "MotionQuality": 0,
+                    "BodyType": 2,
+                    "Layer": 0,
+                    "UseGravity": true,
+                    "RotateX": true,
+                    "RotateY": true,
+                    "RotateZ": true,
+                    "MoveX": true,
+                    "MoveY": true,
+                    "MoveZ": true,
+                    "Mass": 1.0,
+                    "LinearVelocity": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "LinearDamping": 0.0,
+                    "MaxLinearVelocity": 500.0,
+                    "AngularVelocity": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "AngularDamping": 0.05000000074505806,
+                    "MaxAngularVelocity": 47.1238899230957,
+                    "Restitution": 0.0,
+                    "Friction": 0.20000000298023224,
+                    "ApplyGyroscopicForce": false,
+                    "AllowSleeping": true,
+                    "IsSensor": false,
+                    "RetainAcceleration": false,
+                    "GravityFactor": 1.0,
+                    "CenterMass": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "NetworkIdentityComponent": {
+                    "NetId": 1001,
+                    "OwnerClient": 0,
+                    "Replicate": true,
+                    "Prefab": ""
+                }
+            }
+        ]
+    }
+}
