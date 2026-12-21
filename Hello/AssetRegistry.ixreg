@@ -2,84 +2,9 @@
     "AssetRegistry": {
         "Assets": [
             {
-                "Handle": 100001,
-                "Type": "Scene",
-                "Filepath": "Assets/Scenes/MainDemo.ixscene"
-            },
-            {
-                "Handle": 100002,
-                "Type": "Font",
-                "Filepath": "Assets/Fonts/JetBrainsMono-Bold.ttf"
-            },
-            {
-                "Handle": 100010,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/Mat_Ground.ixmat"
-            },
-            {
-                "Handle": 100011,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/Mat_Platform.ixmat"
-            },
-            {
-                "Handle": 100012,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/Mat_MovingPlatform.ixmat"
-            },
-            {
-                "Handle": 100013,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/Mat_BouncePad.ixmat"
-            },
-            {
-                "Handle": 100014,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/Mat_Crate.ixmat"
-            },
-            {
-                "Handle": 100015,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/Mat_Sphere.ixmat"
-            },
-            {
-                "Handle": 100016,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/Mat_Gold.ixmat"
-            },
-            {
-                "Handle": 100017,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/Mat_GoalPad.ixmat"
-            },
-            {
-                "Handle": 100020,
-                "Type": "AnimatorController",
-                "Filepath": "Assets/Characters/RobotExpressive/RobotAnimator.ac"
-            },
-            {
-                "Handle": 100028,
-                "Type": "Font",
-                "Filepath": "Assets/Fonts/JetBrainsMono-Bold.ttf"
-            },
-            {
-                "Handle": 49980650083911860,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/No.ixanim"
-            },
-            {
                 "Handle": 91857657260551603,
                 "Type": "Texture",
                 "Filepath": "Assets/embedded_texture_0.png"
-            },
-            {
-                "Handle": 93508505411382561,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/ssr_hiz.compute.hlsl"
-            },
-            {
-                "Handle": 115573676855604838,
-                "Type": "Material",
-                "Filepath": "Assets/texture.ixmat"
             },
             {
                 "Handle": 118959824587590657,
@@ -87,59 +12,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_17.png"
             },
             {
-                "Handle": 129153476186545262,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/outline.pixel.hlsl"
-            },
-            {
-                "Handle": 138781400231768604,
-                "Type": "Material",
-                "Filepath": "build/windows/.ignpak_cache/Assets/texture.ixmat"
-            },
-            {
-                "Handle": 158514079440321689,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_rotate.png"
-            },
-            {
-                "Handle": 200941717902387783,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_scale.png"
-            },
-            {
-                "Handle": 247795413042560131,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/Wave.ixanim"
-            },
-            {
-                "Handle": 251128180975454240,
-                "Type": "Mesh",
-                "Filepath": "Assets/Props/FPS/PlasmaBolt.glb"
-            },
-            {
-                "Handle": 283794408606133173,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_arrow.png"
-            },
-            {
-                "Handle": 455692200764626664,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/ssao.compute.hlsl"
-            },
-            {
-                "Handle": 519570653997950566,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/gi_debug_probe.vertex.hlsl"
-            },
-            {
-                "Handle": 526995466394195539,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/barrel_large.mesh"
-            },
-            {
-                "Handle": 646192295745919391,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/composite.pixel.hlsl"
+                "Handle": 593540897443441148,
+                "Type": "CSharpScript",
+                "Filepath": "Scripts/Game.cs"
             },
             {
                 "Handle": 703475606905139087,
@@ -150,46 +25,6 @@
                 "Handle": 735621359313912792,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_6.png"
-            },
-            {
-                "Handle": 775668864727291294,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/mesh_anim_opaque.pixel.hlsl"
-            },
-            {
-                "Handle": 796275172331220433,
-                "Type": "Material",
-                "Filepath": "Assets/Characters/RobotExpressive/Black.ixmat"
-            },
-            {
-                "Handle": 862687886734398992,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/gi_debug_probe.pixel.hlsl"
-            },
-            {
-                "Handle": 907158018085272992,
-                "Type": "Mesh",
-                "Filepath": "Assets/Props/FPS/DamagedHelmet.glb"
-            },
-            {
-                "Handle": 970617691749241032,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/Props/Avocado.mesh"
-            },
-            {
-                "Handle": 1038249330403202873,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_skeleton.png"
-            },
-            {
-                "Handle": 1079132320468626174,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/ssr_denoise.compute.hlsl"
-            },
-            {
-                "Handle": 1094827651928374650,
-                "Type": "Font",
-                "Filepath": "Assets/Fonts/JetBrainsMono-Bold.ttf"
             },
             {
                 "Handle": 1162140275891435166,
@@ -212,11 +47,6 @@
                 "Filepath": "Assets/Sponza/embedded_texture_15.png"
             },
             {
-                "Handle": 1248386073488362022,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/infinite_grid.pixel.hlsl"
-            },
-            {
                 "Handle": 1343670081013674404,
                 "Type": "Material",
                 "Filepath": "Assets/Sponza/Material_6.ixmat"
@@ -232,11 +62,6 @@
                 "Filepath": "Assets/Sponza/embedded_texture_10.png"
             },
             {
-                "Handle": 1455869198753708294,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/batch_2d_circle.pixel.hlsl"
-            },
-            {
                 "Handle": 1472309917403791098,
                 "Type": "Material",
                 "Filepath": "Assets/Sponza/Material_23.ixmat"
@@ -247,39 +72,9 @@
                 "Filepath": "Assets/DefaultMeshes/embedded_texture_0.png"
             },
             {
-                "Handle": 1486087688009903763,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/Yes.ixanim"
-            },
-            {
                 "Handle": 1505620511514730110,
                 "Type": "Mesh",
                 "Filepath": "Assets/TestMesh/Duck.glb"
-            },
-            {
-                "Handle": 1641386165452492381,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/Props/Avocado_1.mesh"
-            },
-            {
-                "Handle": 1697664837898314152,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/hdr/kiara_1_dawn_4k.hdr"
-            },
-            {
-                "Handle": 1827495519242722034,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/gi_project_sh.compute.hlsl"
-            },
-            {
-                "Handle": 1901193187930082066,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/gi_point_shadow.pixel.hlsl"
-            },
-            {
-                "Handle": 1951988752148752170,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_play.png"
             },
             {
                 "Handle": 1964424733551290886,
@@ -292,16 +87,6 @@
                 "Filepath": "Assets/Sponza/embedded_texture_63.png"
             },
             {
-                "Handle": 1998813184739090813,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/particle.pixel.hlsl"
-            },
-            {
-                "Handle": 2045315682693042477,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/FPS/Mat_RoughConcrete.ixmat"
-            },
-            {
                 "Handle": 2085940850560591893,
                 "Type": "Scene",
                 "Filepath": "Assets/Scenes/Networking.ixscene"
@@ -312,34 +97,14 @@
                 "Filepath": "Assets/Sponza/Material_24.ixmat"
             },
             {
-                "Handle": 2195971121807958326,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/Assets/dungeon_texture.png"
-            },
-            {
                 "Handle": 2361768558102194268,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_19.png"
             },
             {
-                "Handle": 2451521434766767928,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/FPS/Mat_MatteRubber.ixmat"
-            },
-            {
-                "Handle": 2469617217323840044,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/world/ic_world_camera.png"
-            },
-            {
                 "Handle": 2484349401676615013,
                 "Type": "Material",
                 "Filepath": "Assets/Sponza/Material_0.ixmat"
-            },
-            {
-                "Handle": 2533463670303507988,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/object_id_resolve.pixel.hlsl"
             },
             {
                 "Handle": 2534491476969445214,
@@ -352,21 +117,6 @@
                 "Filepath": "Assets/Sponza/Material_5.ixmat"
             },
             {
-                "Handle": 2622252281826315160,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/composite.vertex.hlsl"
-            },
-            {
-                "Handle": 2644396269383640757,
-                "Type": "Texture",
-                "Filepath": "Assets/Props/FPS/DamagedHelmet/embedded_texture_3.png"
-            },
-            {
-                "Handle": 2745963366331135566,
-                "Type": "StaticMesh",
-                "Filepath": "build/windows/.ignpak_cache/Assets/barrel_large_Parts/barrel_large.mesh"
-            },
-            {
                 "Handle": 2763499656895830269,
                 "Type": "Texture",
                 "Filepath": "Assets/embedded_texture_3.png"
@@ -375,26 +125,6 @@
                 "Handle": 2769900563016859431,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_45.png"
-            },
-            {
-                "Handle": 2829210534807985551,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/Props/BoxTextured.mesh"
-            },
-            {
-                "Handle": 3007170404663064638,
-                "Type": "Texture",
-                "Filepath": "Assets/dungeon_texture_1.png"
-            },
-            {
-                "Handle": 3116501098474714171,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/Running.ixanim"
-            },
-            {
-                "Handle": 3117929847552733112,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/examples/image_05.png"
             },
             {
                 "Handle": 3150317270049906873,
@@ -412,36 +142,6 @@
                 "Filepath": "Assets/TestMesh/Material_29.ixmat"
             },
             {
-                "Handle": 3167601961322154707,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/mesh_static_opaque.pixel.hlsl"
-            },
-            {
-                "Handle": 3259526182087115714,
-                "Type": "Audio",
-                "Filepath": "Assets/Audio/hit_target.wav"
-            },
-            {
-                "Handle": 3265656984316970132,
-                "Type": "Scene",
-                "Filepath": "Assets/Scenes/GIValidation/GI_OpenPBRShowcase.ixscene"
-            },
-            {
-                "Handle": 3379390328301514600,
-                "Type": "Texture",
-                "Filepath": "Assets/Props/Duck_BaseColor_texture.png"
-            },
-            {
-                "Handle": 3507219774151240204,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_stepping.png"
-            },
-            {
-                "Handle": 3552010293131114009,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/examples/image_04.png"
-            },
-            {
                 "Handle": 3633477008322733985,
                 "Type": "StaticMesh",
                 "Filepath": "Assets/DamagedHelmet.mesh"
@@ -452,39 +152,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_51.png"
             },
             {
-                "Handle": 3735570799106716330,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/ssao.pixel.hlsl"
-            },
-            {
-                "Handle": 3752289904025929876,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/examples/image_09.png"
-            },
-            {
                 "Handle": 3818551338497246186,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_67.png"
-            },
-            {
-                "Handle": 3823816536528372359,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_world_transform.png"
-            },
-            {
-                "Handle": 3864516815493293204,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/batch_2d_circle.vertex.hlsl"
-            },
-            {
-                "Handle": 4187555684474507689,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/FPS/Mat_PolishedCopper.ixmat"
-            },
-            {
-                "Handle": 4194491018363911388,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/Sitting.ixanim"
             },
             {
                 "Handle": 4199778647641968268,
@@ -495,11 +165,6 @@
                 "Handle": 4209700926296928126,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_46.png"
-            },
-            {
-                "Handle": 4220559327386662383,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/nuklear.pixel.hlsl"
             },
             {
                 "Handle": 4227723959825672890,
@@ -517,16 +182,6 @@
                 "Filepath": "Assets/Sponza/embedded_texture_27.png"
             },
             {
-                "Handle": 4366574737482177901,
-                "Type": "LuaScript",
-                "Filepath": "Scripts/Rotation.lua"
-            },
-            {
-                "Handle": 4489216740936604949,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/screen.pixel.hlsl"
-            },
-            {
                 "Handle": 4515300970539794744,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_61.png"
@@ -542,39 +197,9 @@
                 "Filepath": "Assets/Scenes/Empty.ixscene"
             },
             {
-                "Handle": 4629393082141221383,
-                "Type": "Font",
-                "Filepath": "build/windows/.ignpak_cache/resources/fonts/Geist-Regular.ttf"
-            },
-            {
-                "Handle": 4667333629179162266,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_scene.png"
-            },
-            {
-                "Handle": 4677533785270369493,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_material.png"
-            },
-            {
-                "Handle": 4727890040467836863,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/ic_simulate.png"
-            },
-            {
-                "Handle": 4865218826277399961,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/bloom_fullscreen.vertex.hlsl"
-            },
-            {
                 "Handle": 5013517513812892351,
                 "Type": "Material",
                 "Filepath": "Assets/TestMesh/Material_24.ixmat"
-            },
-            {
-                "Handle": 5035768677654193296,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/bloom_upsample.pixel.hlsl"
             },
             {
                 "Handle": 5074315094791516295,
@@ -592,64 +217,9 @@
                 "Filepath": "Assets/TestMesh/blinn3-fx.ixmat"
             },
             {
-                "Handle": 5136138248594081164,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/depth_prepass_anim.vertex.hlsl"
-            },
-            {
-                "Handle": 5156046658160443533,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/csm_anim.vertex.hlsl"
-            },
-            {
-                "Handle": 5220753287101155470,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/ibl_prefilter_ggx.compute.hlsl"
-            },
-            {
-                "Handle": 5240563967183766865,
-                "Type": "Audio",
-                "Filepath": "Assets/Audio/jump_pad.wav"
-            },
-            {
-                "Handle": 5315659343254846124,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/checker-128px.jpg"
-            },
-            {
-                "Handle": 5356054056282553767,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/multiscattering_lut.compute.hlsl"
-            },
-            {
                 "Handle": 5541647193036711178,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_21.png"
-            },
-            {
-                "Handle": 5566361921882400997,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/Props/Duck_1.mesh"
-            },
-            {
-                "Handle": 5608564410954710771,
-                "Type": "Audio",
-                "Filepath": "Assets/Audio/rifle_shot.wav"
-            },
-            {
-                "Handle": 5628576452158306163,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_folder.png"
-            },
-            {
-                "Handle": 5698565069602201161,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/passes/silhouette.pixel.hlsl"
-            },
-            {
-                "Handle": 5723935754500266675,
-                "Type": "Mesh",
-                "Filepath": "Assets/Props/FPS/TacticalCrate.glb"
             },
             {
                 "Handle": 5744073919223715488,
@@ -657,74 +227,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_40.png"
             },
             {
-                "Handle": 5805597937420856007,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/batch_2d_line.vertex.hlsl"
-            },
-            {
-                "Handle": 5805619208508732074,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/Standing.ixanim"
-            },
-            {
-                "Handle": 5822839131099997624,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/msdf_font_color_only.pixel.hlsl"
-            },
-            {
-                "Handle": 6012538090998002116,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/FPS/Mat_MirrorChrome.ixmat"
-            },
-            {
-                "Handle": 6084944616298138354,
-                "Type": "Material",
-                "Filepath": "Assets/Props/2256_Avocado_d.ixmat"
-            },
-            {
-                "Handle": 6099069547355135216,
-                "Type": "Scene",
-                "Filepath": "Assets/Scenes/GIValidation/GI_SunlitCorridorAtrium.ixscene"
-            },
-            {
                 "Handle": 6176088449472953689,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_39.png"
-            },
-            {
-                "Handle": 6209863875257584874,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/hdr/rogland_clear_night_4k.hdr"
-            },
-            {
-                "Handle": 6230542724410463965,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/gtao_prefilter_depth.compute.hlsl"
-            },
-            {
-                "Handle": 6283005348334205475,
-                "Type": "Widget",
-                "Filepath": "Assets/UI/FPS_GameplayHUD.wdgt"
-            },
-            {
-                "Handle": 6286307436083498357,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/examples/image_06.png"
-            },
-            {
-                "Handle": 6368703155788114445,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/batch_2d_quad.vertex.hlsl"
-            },
-            {
-                "Handle": 6415118842866617397,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/ic_stop.png"
-            },
-            {
-                "Handle": 6510801465739250312,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/ic_stepping.png"
             },
             {
                 "Handle": 6579843305901299697,
@@ -732,19 +237,9 @@
                 "Filepath": "Assets/Material_MR.ixmat"
             },
             {
-                "Handle": 6624530890808932250,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/Jump.ixanim"
-            },
-            {
                 "Handle": 6685572040349999322,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_50.png"
-            },
-            {
-                "Handle": 6696272587586827308,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/FPS/Mat_MatteTerracotta.ixmat"
             },
             {
                 "Handle": 6708331448083821981,
@@ -752,39 +247,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_33.png"
             },
             {
-                "Handle": 6760975715794657171,
-                "Type": "Audio",
-                "Filepath": "Assets/Audio/pulse_shot.wav"
-            },
-            {
-                "Handle": 6886871699447745262,
-                "Type": "Texture",
-                "Filepath": "Assets/HDRIs/kloppenheim_06_puresky_1k.hdr"
-            },
-            {
-                "Handle": 6888392332919845603,
-                "Type": "Texture",
-                "Filepath": "Assets/Props/embedded_texture_1.png"
-            },
-            {
-                "Handle": 6951637233591374367,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_sk_mesh.png"
-            },
-            {
-                "Handle": 6954902016922125338,
-                "Type": "Material",
-                "Filepath": "Assets/texture_1.ixmat"
-            },
-            {
                 "Handle": 6960894408258769096,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_59.png"
-            },
-            {
-                "Handle": 6970606114947867429,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/Dance.ixanim"
             },
             {
                 "Handle": 7000648133099675344,
@@ -792,29 +257,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_30.png"
             },
             {
-                "Handle": 7038718360811391957,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/mesh_static.vertex.hlsl"
-            },
-            {
                 "Handle": 7096751368943551607,
                 "Type": "Material",
                 "Filepath": "Assets/TestMesh/Material_21.ixmat"
-            },
-            {
-                "Handle": 7123922180552316408,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/passes/composite.pixel.hlsl"
-            },
-            {
-                "Handle": 7124553736790165389,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/barrel_large_Parts/barrel_large.mesh"
-            },
-            {
-                "Handle": 7125346553660131804,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/mesh.outline.vertex.hlsl"
             },
             {
                 "Handle": 7252786398194891047,
@@ -827,34 +272,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_2.png"
             },
             {
-                "Handle": 7374980052644442627,
-                "Type": "Texture",
-                "Filepath": "Assets/Props/embedded_texture_2.png"
-            },
-            {
                 "Handle": 7463181509538575441,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_47.png"
-            },
-            {
-                "Handle": 7498519552084166295,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ignite-icon256px.png"
-            },
-            {
-                "Handle": 7509622614601373898,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/ibl_downsample_cube.compute.hlsl"
-            },
-            {
-                "Handle": 7533559860417242843,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/gi_probe_visibility.compute.hlsl"
-            },
-            {
-                "Handle": 7554652687630984257,
-                "Type": "Font",
-                "Filepath": "build/windows/.ignpak_cache/resources/fonts/Geist-Medium.ttf"
             },
             {
                 "Handle": 7596150373896557088,
@@ -862,39 +282,9 @@
                 "Filepath": "Assets/Sponza/Material_19.ixmat"
             },
             {
-                "Handle": 7597456700769222243,
-                "Type": "LuaScript",
-                "Filepath": "build/windows/.ignpak_cache/.ignite/lua/ignite.d.lua"
-            },
-            {
                 "Handle": 7597786163978979702,
                 "Type": "Material",
                 "Filepath": "Assets/Sponza/Material_22.ixmat"
-            },
-            {
-                "Handle": 7611124825951681802,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_picking.png"
-            },
-            {
-                "Handle": 7740477268739284241,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/Punch.ixanim"
-            },
-            {
-                "Handle": 7804694506365260775,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/imgui.vertex.hlsl"
-            },
-            {
-                "Handle": 7813464777436690806,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/gi_point_shadow_anim.vertex.hlsl"
-            },
-            {
-                "Handle": 7837577931161241080,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/passes/edge_detection.pixel.hlsl"
             },
             {
                 "Handle": 7880776331986431709,
@@ -907,74 +297,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_1.png"
             },
             {
-                "Handle": 7984715537614871278,
-                "Type": "Prefab",
-                "Filepath": "build/windows/.ignpak_cache/Assets/barrel_large.ixprefab"
-            },
-            {
                 "Handle": 7987720558310186221,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_66.png"
-            },
-            {
-                "Handle": 8051099701317660430,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/banner_thin_blue_Parts/banner_thin_blue.mesh"
-            },
-            {
-                "Handle": 8077921468336267898,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/widget.vertex.hlsl"
-            },
-            {
-                "Handle": 8143043598689267271,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_csharp.png"
-            },
-            {
-                "Handle": 8165697410144771534,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/csm.pixel.hlsl"
-            },
-            {
-                "Handle": 8183289581529831950,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/batch_2d_quad.pixel.hlsl"
-            },
-            {
-                "Handle": 8198475896054023102,
-                "Type": "Texture",
-                "Filepath": "Assets/Props/FPS/DamagedHelmet/embedded_texture_4.png"
-            },
-            {
-                "Handle": 8215538106332985084,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_anim_ctrl.png"
-            },
-            {
-                "Handle": 8241649262895165967,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/hdr/klippad_sunrise_2_2k.hdr"
-            },
-            {
-                "Handle": 8263953880845729685,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/gtao_main.compute.hlsl"
-            },
-            {
-                "Handle": 8334234039149182032,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/gi_point_shadow.vertex.hlsl"
-            },
-            {
-                "Handle": 8345746135885623292,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_pause.png"
-            },
-            {
-                "Handle": 8347876710597687241,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/FPS/Mat_SatinCeramic.ixmat"
             },
             {
                 "Handle": 8581625615703982825,
@@ -987,29 +312,9 @@
                 "Filepath": "Assets/embedded_texture_2.png"
             },
             {
-                "Handle": 8661866848424845478,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/depth_prepass.pixel.hlsl"
-            },
-            {
-                "Handle": 8685609258721872011,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/sky_view_lut.compute.hlsl"
-            },
-            {
                 "Handle": 8699704440996981075,
                 "Type": "Material",
                 "Filepath": "Assets/TestMesh/Material_27.ixmat"
-            },
-            {
-                "Handle": 8701454968600772139,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/hdr/snowy_field_2k.hdr"
-            },
-            {
-                "Handle": 8741888408144670855,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/world/ic_world_lighting.png"
             },
             {
                 "Handle": 8756128330706356729,
@@ -1017,74 +322,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_38.png"
             },
             {
-                "Handle": 8953178543544427659,
-                "Type": "Texture",
-                "Filepath": "Assets/Props/Avocado_MetallicRoughness_texture.png"
-            },
-            {
-                "Handle": 8996470465696311516,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/sobel_edge_detection.compute.hlsl"
-            },
-            {
-                "Handle": 9015733474801537749,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/widget.pixel.hlsl"
-            },
-            {
-                "Handle": 9076006147900128538,
-                "Type": "Scene",
-                "Filepath": "Assets/Scenes/GIValidation/GI_ReflectionProbesParallax.ixscene"
-            },
-            {
-                "Handle": 9128063958538335048,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/ic_file.png"
-            },
-            {
-                "Handle": 9135436576901674607,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/msdf_font.pixel.hlsl"
-            },
-            {
                 "Handle": 9136142690863996801,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_64.png"
-            },
-            {
-                "Handle": 9167242741416187666,
-                "Type": "StaticMesh",
-                "Filepath": "build/windows/.ignpak_cache/resources/staticmeshes/uvsphere.mesh"
-            },
-            {
-                "Handle": 9172818322886732462,
-                "Type": "Material",
-                "Filepath": "Assets/Characters/RobotExpressive/Grey.ixmat"
-            },
-            {
-                "Handle": 9223282872212393254,
-                "Type": "Texture",
-                "Filepath": "Assets/Props/FPS/DamagedHelmet/embedded_texture_0.png"
-            },
-            {
-                "Handle": 9247819304517893531,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_roll.png"
-            },
-            {
-                "Handle": 9267623154570041415,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_unknown.png"
-            },
-            {
-                "Handle": 9350000745848682879,
-                "Type": "Texture",
-                "Filepath": "Assets/Props/FPS/DamagedHelmet/embedded_texture_2.png"
-            },
-            {
-                "Handle": 9362257802799095613,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/FPS/Mat_RoughAsphalt.ixmat"
             },
             {
                 "Handle": 9364792932934290568,
@@ -1097,56 +337,6 @@
                 "Filepath": "Assets/Sponza/Material_2.ixmat"
             },
             {
-                "Handle": 9500000000000000001,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/Props/FPS/VX47_AssaultRifle.mesh"
-            },
-            {
-                "Handle": 9500000000000000002,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/Props/FPS/PlasmaCarbine.mesh"
-            },
-            {
-                "Handle": 9500000000000000003,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/Props/FPS/ExplosiveBarrel.mesh"
-            },
-            {
-                "Handle": 9500000000000000004,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/Props/FPS/TacticalCrate.mesh"
-            },
-            {
-                "Handle": 9500000000000000005,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/Props/FPS/TargetDrone.mesh"
-            },
-            {
-                "Handle": 9500000000000000006,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/Props/FPS/PlasmaBolt.mesh"
-            },
-            {
-                "Handle": 9500000000000000011,
-                "Type": "Audio",
-                "Filepath": "Assets/Audio/ui_click_end.wav"
-            },
-            {
-                "Handle": 9500000000000000012,
-                "Type": "Audio",
-                "Filepath": "Assets/Audio/hit_crit.wav"
-            },
-            {
-                "Handle": 9500000000000000013,
-                "Type": "Audio",
-                "Filepath": "Assets/Audio/weapon_reload.wav"
-            },
-            {
-                "Handle": 9500000000000000014,
-                "Type": "Audio",
-                "Filepath": "Assets/Audio/barrel_explode.wav"
-            },
-            {
                 "Handle": 9610570333213541610,
                 "Type": "Material",
                 "Filepath": "Assets/TestMesh/Material_20.ixmat"
@@ -1155,26 +345,6 @@
                 "Handle": 9654596542682338869,
                 "Type": "Material",
                 "Filepath": "Assets/DefaultMeshes/Cube.ixmat"
-            },
-            {
-                "Handle": 9660949729868377717,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_anim.png"
-            },
-            {
-                "Handle": 9700015700563334806,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/bloom_blur.pixel.hlsl"
-            },
-            {
-                "Handle": 9729682743402515300,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/mesh_anim.pixel.hlsl"
-            },
-            {
-                "Handle": 9746438103978175998,
-                "Type": "Material",
-                "Filepath": "Assets/Props/FPS/DamagedHelmet/Material_MR.ixmat"
             },
             {
                 "Handle": 9803849036179924038,
@@ -1187,24 +357,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_29.png"
             },
             {
-                "Handle": 9941281679561328083,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/jfa_flood.compute.hlsl"
-            },
-            {
-                "Handle": 9942091228686737894,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/screen.vertex.hlsl"
-            },
-            {
                 "Handle": 9993142772095438617,
                 "Type": "Material",
                 "Filepath": "Assets/Sponza/Material_12.ixmat"
-            },
-            {
-                "Handle": 10031375899309006774,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/ssr_trace.compute.hlsl"
             },
             {
                 "Handle": 10054994742391722498,
@@ -1212,44 +367,14 @@
                 "Filepath": "Assets/Sponza/Material_4.ixmat"
             },
             {
-                "Handle": 10065742414420474623,
-                "Type": "Prefab",
-                "Filepath": "Assets/banner_thin_blue.ixprefab"
-            },
-            {
-                "Handle": 10068909008527671842,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_shader.png"
-            },
-            {
                 "Handle": 10083762530802976036,
                 "Type": "Material",
                 "Filepath": "Assets/TestMesh/Material_28.ixmat"
             },
             {
-                "Handle": 10095788991906040627,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/mesh_static.pixel.hlsl"
-            },
-            {
-                "Handle": 10113820526244306910,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/examples/image_01.png"
-            },
-            {
-                "Handle": 10121903491745666537,
-                "Type": "Texture",
-                "Filepath": "Assets/dungeon_texture.png"
-            },
-            {
                 "Handle": 10147386788782859894,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_52.png"
-            },
-            {
-                "Handle": 10148842803858111519,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/FPS/Mat_NeonCyanEmissive.ixmat"
             },
             {
                 "Handle": 10249316627238553532,
@@ -1287,9 +412,9 @@
                 "Filepath": "Assets/Sponza/Material_11.ixmat"
             },
             {
-                "Handle": 10532768398648811950,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/passes/gaussian_blur.pixel.hlsl"
+                "Handle": 10588626786634532465,
+                "Type": "LuaScript",
+                "Filepath": ".ignite/lua/ignite.d.lua"
             },
             {
                 "Handle": 10609160651372661909,
@@ -1302,16 +427,6 @@
                 "Filepath": "Scripts/TestScript.lua"
             },
             {
-                "Handle": 10624292615189390334,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/depth_prepass_opaque.pixel.hlsl"
-            },
-            {
-                "Handle": 10795731076907180029,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_st_mesh.png"
-            },
-            {
                 "Handle": 10799101581365009665,
                 "Type": "Material",
                 "Filepath": "Assets/Sponza/Material_10.ixmat"
@@ -1322,49 +437,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_9.png"
             },
             {
-                "Handle": 10896928773847396847,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/bloom_downsample.pixel.hlsl"
-            },
-            {
-                "Handle": 10931150254739352129,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/ssao_blur.compute.hlsl"
-            },
-            {
-                "Handle": 11006082589514488365,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/transmittance_lut.compute.hlsl"
-            },
-            {
-                "Handle": 11011587100356735786,
-                "Type": "Texture",
-                "Filepath": "Assets/Props/FPS/DamagedHelmet/embedded_texture_1.png"
-            },
-            {
-                "Handle": 11098063577063113560,
-                "Type": "Scene",
-                "Filepath": "Assets/Scenes/GIValidation/GI_CornellBox.ixscene"
-            },
-            {
                 "Handle": 11107070122873484660,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_20.png"
-            },
-            {
-                "Handle": 11195833070019743305,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/Idle.ixanim"
-            },
-            {
-                "Handle": 11232593576733536064,
-                "Type": "Audio",
-                "Filepath": "Assets/Audio/ui_click.wav"
-            },
-            {
-                "Handle": 11233258005906903096,
-                "Type": "Material",
-                "Filepath": "Assets/Props/Texture.ixmat"
             },
             {
                 "Handle": 11273436453786848709,
@@ -1372,39 +447,14 @@
                 "Filepath": "Assets/Sponza/embedded_texture_60.png"
             },
             {
-                "Handle": 11316410559923992855,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/checker.jpg"
-            },
-            {
-                "Handle": 11319970510276598483,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_stop.png"
-            },
-            {
                 "Handle": 11463160152154607582,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_68.png"
             },
             {
-                "Handle": 11488354295993098228,
-                "Type": "Mesh",
-                "Filepath": "Assets/Props/FPS/VX47_AssaultRifle.glb"
-            },
-            {
                 "Handle": 11507521477048919983,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_34.png"
-            },
-            {
-                "Handle": 11586747182365259059,
-                "Type": "Mesh",
-                "Filepath": "Assets/Props/FPS/PlasmaCarbine.glb"
-            },
-            {
-                "Handle": 11695814011680151975,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/examples/image_03.png"
             },
             {
                 "Handle": 11828483894726676696,
@@ -1417,59 +467,9 @@
                 "Filepath": "Assets/Sponza/Material_3.ixmat"
             },
             {
-                "Handle": 11942883588630889402,
-                "Type": "StaticMesh",
-                "Filepath": "build/windows/.ignpak_cache/Assets/banner_thin_blue.mesh"
-            },
-            {
-                "Handle": 11966629188876956150,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/ibl_equirect_to_cube.compute.hlsl"
-            },
-            {
-                "Handle": 11971043884916365979,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/skybox.pixel.hlsl"
-            },
-            {
-                "Handle": 11991392754981000421,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/imgui.pixel.hlsl"
-            },
-            {
-                "Handle": 12067581777637923948,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/infinite_grid.vertex.hlsl"
-            },
-            {
-                "Handle": 12091667214104364287,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/Props/FPS/DamagedHelmet/DamagedHelmet.mesh"
-            },
-            {
-                "Handle": 12136098296841181153,
-                "Type": "SkeletalMesh",
-                "Filepath": "Assets/Characters/RobotExpressive/RobotExpressive.skmesh"
-            },
-            {
-                "Handle": 12180756014438589004,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/examples/image_02.png"
-            },
-            {
                 "Handle": 12182522038947470230,
                 "Type": "Material",
                 "Filepath": "Assets/Sponza/Material_18.ixmat"
-            },
-            {
-                "Handle": 12206715899188766470,
-                "Type": "Audio",
-                "Filepath": "Assets/Audio/ui_hover.wav"
-            },
-            {
-                "Handle": 12255151608030378080,
-                "Type": "Audio",
-                "Filepath": "Assets/Audio/hit_metal.wav"
             },
             {
                 "Handle": 12263542517293352764,
@@ -1482,34 +482,9 @@
                 "Filepath": "Assets/Sponza/Material_14.ixmat"
             },
             {
-                "Handle": 12360627346501782315,
-                "Type": "Prefab",
-                "Filepath": "Assets/barrel_large.ixprefab"
-            },
-            {
-                "Handle": 12373238168023470900,
-                "Type": "Font",
-                "Filepath": "build/windows/.ignpak_cache/resources/fonts/segoeui.ttf"
-            },
-            {
-                "Handle": 12474025087504582692,
-                "Type": "Mesh",
-                "Filepath": "Assets/Props/FPS/Lantern.glb"
-            },
-            {
                 "Handle": 12487124152484944888,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_49.png"
-            },
-            {
-                "Handle": 12504074243297964117,
-                "Type": "Font",
-                "Filepath": "build/windows/.ignpak_cache/resources/fonts/GeistMono-Regular.ttf"
-            },
-            {
-                "Handle": 12589598683420974247,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/gtao_denoise.compute.hlsl"
             },
             {
                 "Handle": 12631506277302552200,
@@ -1522,59 +497,9 @@
                 "Filepath": "Assets/Sponza/Material_20.ixmat"
             },
             {
-                "Handle": 12654980968565449223,
-                "Type": "Prefab",
-                "Filepath": "build/windows/.ignpak_cache/Assets/banner_thin_blue.ixprefab"
-            },
-            {
-                "Handle": 12844502706978975989,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/ssao.vertex.hlsl"
-            },
-            {
-                "Handle": 12856994190560798432,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/FPS/Mat_PolishedGold.ixmat"
-            },
-            {
-                "Handle": 12959973874828397093,
-                "Type": "Material",
-                "Filepath": "Assets/Props/blinn3-fx_1.ixmat"
-            },
-            {
                 "Handle": 12968590058925055354,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_28.png"
-            },
-            {
-                "Handle": 13073711815677964821,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/FPS/Mat_BrushedSteel.ixmat"
-            },
-            {
-                "Handle": 13129013238526493779,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_material_2d.png"
-            },
-            {
-                "Handle": 13136669649416798175,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_font.png"
-            },
-            {
-                "Handle": 13141044788197458849,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/csm_static.vertex.hlsl"
-            },
-            {
-                "Handle": 13155593634019545998,
-                "Type": "Audio",
-                "Filepath": "Assets/Audio/ping_pong.mp3"
-            },
-            {
-                "Handle": 13231573084348628075,
-                "Type": "Scene",
-                "Filepath": "Assets/Scenes/FPSMenu.ixscene"
             },
             {
                 "Handle": 13267363823321511039,
@@ -1582,29 +507,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_0.png"
             },
             {
-                "Handle": 13315191275526553041,
-                "Type": "Font",
-                "Filepath": "build/windows/.ignpak_cache/resources/fonts/Geist-Bold.ttf"
-            },
-            {
-                "Handle": 13326653809704054624,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_sprite_sheet.png"
-            },
-            {
                 "Handle": 13363433163714199368,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_65.png"
-            },
-            {
-                "Handle": 13383454037512489586,
-                "Type": "Scene",
-                "Filepath": "Assets/Scenes/FPSArena.ixscene"
-            },
-            {
-                "Handle": 13440864786570435307,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_local_transform.png"
             },
             {
                 "Handle": 13449074839661454214,
@@ -1612,29 +517,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_18.png"
             },
             {
-                "Handle": 13502276134192648289,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/gizmo.pixel.hlsl"
-            },
-            {
                 "Handle": 13505718237305496517,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_23.png"
-            },
-            {
-                "Handle": 13540319437788815171,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/outline.vertex.hlsl"
-            },
-            {
-                "Handle": 13623214675754098484,
-                "Type": "Material",
-                "Filepath": "build/windows/.ignpak_cache/Assets/texture_1.ixmat"
-            },
-            {
-                "Handle": 13636036252054867992,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/jfa_outline.compute.hlsl"
             },
             {
                 "Handle": 13637872898109405920,
@@ -1642,59 +527,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_62.png"
             },
             {
-                "Handle": 13651383288138438867,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_lua.png"
-            },
-            {
-                "Handle": 13669366685357449935,
-                "Type": "Texture",
-                "Filepath": "Assets/Props/Avocado_Normal_texture.png"
-            },
-            {
-                "Handle": 13669646693628099575,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/Props/Duck.mesh"
-            },
-            {
-                "Handle": 13685065113613898623,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/skybox.vertex.hlsl"
-            },
-            {
                 "Handle": 13696660838990010678,
                 "Type": "Material",
                 "Filepath": "Assets/TestMesh/Material_26.ixmat"
-            },
-            {
-                "Handle": 13706518437926054881,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/ThumbsUp.ixanim"
-            },
-            {
-                "Handle": 13715299563057391610,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/particle.vertex.hlsl"
-            },
-            {
-                "Handle": 13724074120990473660,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/msdf_font.vertex.hlsl"
-            },
-            {
-                "Handle": 13734612050319106672,
-                "Type": "Audio",
-                "Filepath": "Assets/Audio/arena_ambient.mp3"
-            },
-            {
-                "Handle": 13798299963633127977,
-                "Type": "Material",
-                "Filepath": "Assets/Characters/RobotExpressive/Main.ixmat"
-            },
-            {
-                "Handle": 13810600111191535806,
-                "Type": "Material",
-                "Filepath": "Assets/Props/2256_Avocado_d_1.ixmat"
             },
             {
                 "Handle": 13824716305260850945,
@@ -1702,54 +537,9 @@
                 "Filepath": "Assets/Sponza/Material_15.ixmat"
             },
             {
-                "Handle": 13894466622374308742,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/gizmo.vertex.hlsl"
-            },
-            {
                 "Handle": 13916527088709802223,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_22.png"
-            },
-            {
-                "Handle": 13952465026886948373,
-                "Type": "Mesh",
-                "Filepath": "Assets/Characters/RobotExpressive/RobotExpressive.glb"
-            },
-            {
-                "Handle": 14001440461023133063,
-                "Type": "Texture",
-                "Filepath": "Assets/Props/embedded_texture_0.png"
-            },
-            {
-                "Handle": 14001679513396207949,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_anim_2d.png"
-            },
-            {
-                "Handle": 14026181933728809512,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/Death.ixanim"
-            },
-            {
-                "Handle": 14067561036669711691,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/eyes_open.png"
-            },
-            {
-                "Handle": 14082676785559292159,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/ic_folder.png"
-            },
-            {
-                "Handle": 14167654074614264621,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_audio.png"
-            },
-            {
-                "Handle": 14219720441483842441,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_anim_ctrl_2d.png"
             },
             {
                 "Handle": 14222743365000296554,
@@ -1757,39 +547,9 @@
                 "Filepath": "Assets/TestMesh/embedded_texture_0.png"
             },
             {
-                "Handle": 14253034129789901648,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/ic_plus.png"
-            },
-            {
                 "Handle": 14349931551767709707,
                 "Type": "StaticMesh",
                 "Filepath": "Assets/TestMesh/Duck.mesh"
-            },
-            {
-                "Handle": 14383956591153807862,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/Assets/dungeon_texture_1.png"
-            },
-            {
-                "Handle": 14393258282458718736,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/widget_msdf_font.pixel.hlsl"
-            },
-            {
-                "Handle": 14415366142582097902,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/examples/image_07.png"
-            },
-            {
-                "Handle": 14471409832583259461,
-                "Type": "StaticMesh",
-                "Filepath": "build/windows/.ignpak_cache/Assets/banner_thin_blue_Parts/banner_thin_blue.mesh"
-            },
-            {
-                "Handle": 14507124213689105307,
-                "Type": "LuaScript",
-                "Filepath": "build/windows/.ignpak_cache/resources/lua/ignite.d.lua"
             },
             {
                 "Handle": 14514980270823801148,
@@ -1800,26 +560,6 @@
                 "Handle": 14552562962211271371,
                 "Type": "Material",
                 "Filepath": "Assets/Sponza/Material_7.ixmat"
-            },
-            {
-                "Handle": 14559035923226433742,
-                "Type": "Texture",
-                "Filepath": "Assets/Props/Avocado_BaseColor_texture.png"
-            },
-            {
-                "Handle": 14628870577682602404,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/ic_pause.png"
-            },
-            {
-                "Handle": 14637491921930321715,
-                "Type": "Scene",
-                "Filepath": "Assets/Scenes/GIValidation/GI_ThinWallLeakTest.ixscene"
-            },
-            {
-                "Handle": 14665343695351463744,
-                "Type": "Mesh",
-                "Filepath": "Assets/Props/FPS/ExplosiveBarrel.glb"
             },
             {
                 "Handle": 14676696802999546464,
@@ -1842,16 +582,6 @@
                 "Filepath": "Assets/Sponza/embedded_texture_58.png"
             },
             {
-                "Handle": 14805410765170523321,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_add.png"
-            },
-            {
-                "Handle": 14862460172856971480,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/nuklear.vertex.hlsl"
-            },
-            {
                 "Handle": 14867358674042300898,
                 "Type": "Scene",
                 "Filepath": "Assets/Scenes/Default.ixscene"
@@ -1862,39 +592,9 @@
                 "Filepath": "Assets/embedded_texture_4.png"
             },
             {
-                "Handle": 15341683802629369554,
-                "Type": "Skeleton",
-                "Filepath": "Assets/Characters/RobotExpressive/RobotExpressive.ixskel"
-            },
-            {
                 "Handle": 15411257794548044193,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_36.png"
-            },
-            {
-                "Handle": 15540490380851235589,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/WalkJump.ixanim"
-            },
-            {
-                "Handle": 15687202656041310341,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/eyes_closed.png"
-            },
-            {
-                "Handle": 15726826690600203939,
-                "Type": "SkeletalAnimation",
-                "Filepath": "Assets/Characters/RobotExpressive/Walking.ixanim"
-            },
-            {
-                "Handle": 15779740577124715711,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/FPS/Mat_TargetCrimson.ixmat"
-            },
-            {
-                "Handle": 15791375004667761204,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/particle.compute.hlsl"
             },
             {
                 "Handle": 15854530735240734238,
@@ -1907,44 +607,9 @@
                 "Filepath": "Assets/Scenes/Default.ixscene"
             },
             {
-                "Handle": 16146984404276908919,
-                "Type": "Mesh",
-                "Filepath": "Assets/Props/FPS/BoomBox.glb"
-            },
-            {
-                "Handle": 16176796658309022622,
-                "Type": "Widget",
-                "Filepath": "Assets/UI/FPS_MainMenu.wdgt"
-            },
-            {
                 "Handle": 16195086847113324783,
                 "Type": "Scene",
                 "Filepath": "Assets/Scenes/TestScene.ixscene"
-            },
-            {
-                "Handle": 16260744243057446445,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/ssao_blur.pixel.hlsl"
-            },
-            {
-                "Handle": 16280335263732592398,
-                "Type": "StaticMesh",
-                "Filepath": "build/windows/.ignpak_cache/Assets/barrel_large.mesh"
-            },
-            {
-                "Handle": 16282979616501374289,
-                "Type": "Font",
-                "Filepath": "build/windows/.ignpak_cache/resources/fonts/Geist-SemiBold.ttf"
-            },
-            {
-                "Handle": 16292048625131870131,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/textures/cursor_128px.png"
-            },
-            {
-                "Handle": 16399734049777074241,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/fxaa.vertex.hlsl"
             },
             {
                 "Handle": 16712633555047870114,
@@ -1952,29 +617,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_32.png"
             },
             {
-                "Handle": 16722903131396664836,
-                "Type": "LuaScript",
-                "Filepath": "build/windows/.ignpak_cache/Scripts/Rotation.lua"
-            },
-            {
-                "Handle": 16748964132136311984,
-                "Type": "Mesh",
-                "Filepath": "Assets/Props/FPS/TargetDrone.glb"
-            },
-            {
-                "Handle": 16762444080478458413,
-                "Type": "Material",
-                "Filepath": "Assets/Props/blinn3-fx.ixmat"
-            },
-            {
                 "Handle": 16922176409385124477,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_24.png"
-            },
-            {
-                "Handle": 16975426977785139280,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_simulate.png"
             },
             {
                 "Handle": 17079275807141609822,
@@ -1982,39 +627,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_44.png"
             },
             {
-                "Handle": 17148452549598989670,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/ic_play.png"
-            },
-            {
-                "Handle": 17157886431777623114,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/fxaa.pixel.hlsl"
-            },
-            {
                 "Handle": 17183788310780342161,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_43.png"
-            },
-            {
-                "Handle": 17240176494493227555,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/widget_msdf_font.vertex.hlsl"
-            },
-            {
-                "Handle": 17275429293981599563,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/mesh_anim.vertex.hlsl"
-            },
-            {
-                "Handle": 17420570106514860136,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/Mat_Metallic.ixmat"
-            },
-            {
-                "Handle": 17440146609365759546,
-                "Type": "Material",
-                "Filepath": "Assets/Materials/FPS/Mat_SemiMetalAlloy.ixmat"
             },
             {
                 "Handle": 17451496184735848162,
@@ -2022,34 +637,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_16.png"
             },
             {
-                "Handle": 17490089426188255723,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/batch_2d_line.pixel.hlsl"
-            },
-            {
-                "Handle": 17548022255204732346,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/examples/image_08.png"
-            },
-            {
                 "Handle": 17697427429416110452,
                 "Type": "Mesh",
                 "Filepath": "Assets/TestMesh/DamagedHelmet.glb"
-            },
-            {
-                "Handle": 17744745372737869430,
-                "Type": "StaticMesh",
-                "Filepath": "Assets/banner_thin_blue.mesh"
-            },
-            {
-                "Handle": 17763391981771569265,
-                "Type": "Mesh",
-                "Filepath": "Assets/Props/FPS/WaterBottle.glb"
-            },
-            {
-                "Handle": 17815123061385021022,
-                "Type": "Scene",
-                "Filepath": "build/windows/.ignpak_cache/Assets/Scenes/Default.ixscene"
             },
             {
                 "Handle": 17858712929102491853,
@@ -2057,24 +647,9 @@
                 "Filepath": "Assets/Sponza/embedded_texture_5.png"
             },
             {
-                "Handle": 17875155562210100191,
-                "Type": "Texture",
-                "Filepath": "build/windows/.ignpak_cache/resources/ui/editor/ic_editor_translate.png"
-            },
-            {
-                "Handle": 17910236227327322959,
-                "Type": "Font",
-                "Filepath": "build/windows/.ignpak_cache/resources/fonts/lucide.ttf"
-            },
-            {
                 "Handle": 17939699747549790000,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_31.png"
-            },
-            {
-                "Handle": 17993500686520302712,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/jfa_seed.compute.hlsl"
             },
             {
                 "Handle": 18225615334509819470,
@@ -2085,11 +660,6 @@
                 "Handle": 18272784482911112921,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_3.png"
-            },
-            {
-                "Handle": 18295174134835688235,
-                "Type": "Shader",
-                "Filepath": "build/windows/.ignpak_cache/resources/shaders/depth_prepass.vertex.hlsl"
             }
         ]
     }

@@ -578,12 +578,12 @@
                 "Order": 3,
                 "Transform": {
                     "WorldTranslation": [
-                        13.4238920211792,
-                        13.266027450561523,
-                        6.1806254386901855
+                        12.876235961914063,
+                        15.186290740966797,
+                        6.068092346191406
                     ],
                     "WorldRotation": [
-                        0.010412849485874176,
+                        0.010412853211164474,
                         -0.27023550868034363,
                         0.14080427587032318,
                         0.9523857235908508
@@ -594,12 +594,12 @@
                         0.9999999403953552
                     ],
                     "LocalTranslation": [
-                        13.4238920211792,
-                        13.266027450561523,
-                        6.1806254386901855
+                        12.876235961914063,
+                        15.186290740966797,
+                        6.068092346191406
                     ],
                     "LocalRotation": [
-                        0.010412849485874176,
+                        0.010412853211164474,
                         -0.27023550868034363,
                         0.14080429077148438,
                         0.952385663986206
@@ -1387,11 +1387,78 @@
                 }
             },
             {
+                "ID": 3300370050558574154,
+                "Name": "Helmet",
+                "Type": "Node",
+                "Parent": 0,
+                "Order": 8,
+                "Transform": {
+                    "WorldTranslation": [
+                        16.04519271850586,
+                        6.344310760498047,
+                        8.05213737487793
+                    ],
+                    "WorldRotation": [
+                        0.00021143171761650592,
+                        0.4999999403953552,
+                        0.0001220705162268132,
+                        0.8660253882408142
+                    ],
+                    "WorldScale": [
+                        1.8749998807907104,
+                        1.8750001192092896,
+                        1.875
+                    ],
+                    "LocalTranslation": [
+                        16.04519271850586,
+                        6.344310760498047,
+                        8.05213737487793
+                    ],
+                    "LocalRotation": [
+                        0.00021143173216842115,
+                        0.4999999701976776,
+                        0.00012207053077872843,
+                        0.8660253286361694
+                    ],
+                    "LocalScale": [
+                        1.875,
+                        1.8750001192092896,
+                        1.8750001192092896
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                },
+                "Arrow": {
+                    "Color": [
+                        1.0,
+                        0.00952380895614624,
+                        0.00952380895614624,
+                        1.0
+                    ],
+                    "Length": 4.260000228881836,
+                    "HeadSize": 0.47999995946884155,
+                    "EditorOnly": true
+                },
+                "StaticMesh": {
+                    "Handle": 3633477008322733985
+                },
+                "LuaScript": {
+                    "ScriptHandle": 10610860823475104656,
+                    "ScriptPath": "Scripts/TestScript.lua"
+                }
+            },
+            {
                 "ID": 11012705756683381981,
                 "Name": "Duck",
                 "Type": "Node",
                 "Parent": 0,
-                "Order": 8,
+                "Order": 9,
                 "Transform": {
                     "WorldTranslation": [
                         7.400000095367432,
@@ -149280,7 +149347,7 @@
                 "Name": "Duck_Net",
                 "Type": "Node",
                 "Parent": 0,
-                "Order": 9,
+                "Order": 10,
                 "Transform": {
                     "WorldTranslation": [
                         15.389555931091309,
@@ -149379,7 +149446,7 @@
                 "Name": "Floor",
                 "Type": "Node",
                 "Parent": 0,
-                "Order": 10,
+                "Order": 11,
                 "Transform": {
                     "WorldTranslation": [
                         0.0,
@@ -149423,6 +149490,11 @@
                     "ReceiveGI": true
                 },
                 "PlaneCollider": {
+                    "Center": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
                     "Scale": [
                         1.0,
                         1.0,
@@ -149435,7 +149507,7 @@
                 "Name": "Lighting",
                 "Type": "Invalid",
                 "Parent": 0,
-                "Order": 11,
+                "Order": 12,
                 "Transform": {
                     "WorldTranslation": [
                         0.0,
@@ -149661,6 +149733,9 @@
                     "EdgeFade": 1.0,
                     "Intensity": 1.0,
                     "Priority": 0,
+                    "DynamicRelight": false,
+                    "RelightProbesPerFrame": 4,
+                    "RelightHysteresis": 0.9200000166893005,
                     "BakedAsset": 0,
                     "BakedAssetPath": "Baked/Default/6733929196174430903.igi",
                     "BakeHash": 8787930124281126752
@@ -149748,7 +149823,7 @@
                 "Name": "Main Camera",
                 "Type": "Camera",
                 "Parent": 0,
-                "Order": 12,
+                "Order": 13,
                 "Transform": {
                     "WorldTranslation": [
                         31.369726181030273,
@@ -149828,7 +149903,7 @@
                         ],
                         "ChromAbAmount": 0.0003000000142492354,
                         "ChromAbRadial": 0.0,
-                        "AoMode": 2,
+                        "AoMode": 1,
                         "AoRadius": 1.0,
                         "AoBias": 0.75,
                         "AoIntensity": 0.550000011920929,
@@ -149840,9 +149915,9 @@
                         "FXAAEdgeThreshold": 0.06300000101327896,
                         "FXAAEdgeThresholdMin": 0.08330000191926956,
                         "TonemapMode": 0,
-                        "UpscalingMode": 3,
+                        "UpscalingMode": 0,
                         "UpscaleSharpness": 0.25,
-                        "RenderScale": 0.800000011920929,
+                        "RenderScale": 1.0,
                         "ColorGrading": {
                             "Enabled": true,
                             "Exposure": 2.0,
@@ -149866,7 +149941,9 @@
                                 1.0,
                                 1.0,
                                 1.0
-                            ]
+                            ],
+                            "LUTTextureHandle": 0,
+                            "LUTIntensity": 0.0
                         },
                         "AutoExposure": {
                             "Enabled": true,
@@ -149884,7 +149961,7 @@
                 "Name": "Sponza",
                 "Type": "Node",
                 "Parent": 0,
-                "Order": 13,
+                "Order": 14,
                 "Transform": {
                     "WorldTranslation": [
                         4.500000476837158,
@@ -149936,7 +150013,7 @@
                 "Name": "Wall",
                 "Type": "Node",
                 "Parent": 0,
-                "Order": 14,
+                "Order": 15,
                 "Transform": {
                     "WorldTranslation": [
                         10.15000057220459,
@@ -150036,7 +150113,7 @@
                 "Name": "Wall",
                 "Type": "Node",
                 "Parent": 0,
-                "Order": 15,
+                "Order": 16,
                 "Transform": {
                     "WorldTranslation": [
                         10.15000057220459,
@@ -150136,7 +150213,7 @@
                 "Name": "World Environment",
                 "Type": "Audio",
                 "Parent": 0,
-                "Order": 16,
+                "Order": 17,
                 "Transform": {
                     "WorldTranslation": [
                         0.0,
@@ -150219,7 +150296,47 @@
                         0.10000000149011612,
                         0.10000000149011612,
                         0.10000000149011612
-                    ]
+                    ],
+                    "VolumetricFog": {
+                        "Enabled": false,
+                        "Density": 0.019999999552965164,
+                        "Scattering": 0.75,
+                        "Absorption": 0.15000000596046448,
+                        "Anisotropy": 0.550000011920929,
+                        "HeightFalloff": 0.15000000596046448,
+                        "HeightOffset": 0.0,
+                        "MaxDistance": 120.0,
+                        "LightShaftIntensity": 1.0,
+                        "TemporalBlend": 0.8500000238418579,
+                        "Albedo": [
+                            0.8500000238418579,
+                            0.8999999761581421,
+                            1.0
+                        ]
+                    },
+                    "VolumetricClouds": {
+                        "Enabled": false,
+                        "Coverage": 0.5199999809265137,
+                        "Density": 0.04500000178813934,
+                        "BottomAltitude": 180.0,
+                        "TopAltitude": 520.0,
+                        "Scale": 0.0012000000569969416,
+                        "DetailScale": 0.006500000134110451,
+                        "WindSpeed": 8.0,
+                        "WindDirection": [
+                            1.0,
+                            0.25
+                        ],
+                        "SilverLiningIntensity": 1.399999976158142,
+                        "AmbientIntensity": 0.3499999940395355,
+                        "CloudColor": [
+                            1.0,
+                            0.9800000190734863,
+                            0.949999988079071
+                        ],
+                        "MaxDistance": 12000.0,
+                        "TemporalBlend": 0.800000011920929
+                    }
                 }
             }
         ]

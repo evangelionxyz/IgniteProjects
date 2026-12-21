@@ -4,10 +4,10 @@
             "Overall": 3,
             "Shadows": 2,
             "GlobalIllumination": 3,
-            "AmbientOcclusion": "GTAO",
-            "Reflections": 3,
+            "AmbientOcclusion": "SSAO",
+            "Reflections": 2,
             "ResolutionScale": 3,
-            "PostProcessing": 3
+            "PostProcessing": 2
         },
         "AntiAliasing": {
             "Method": 3,
@@ -18,17 +18,18 @@
             "FXAAEdgeThresholdMin": 0.08330000191926956
         },
         "SceneRenderer": {
-            "RenderScale": 0.800000011920929,
+            "RenderScale": 1.0,
+            "UpscalingMode": 0,
             "ShadowQuality": 2,
             "GIModeOverride": 2,
-            "AOModeOverride": 2,
+            "AOModeOverride": 1,
             "EnableDepthPrepass": true,
             "EnableGPUCulling": true,
             "EnableSpecularAA": true,
             "EnableSSR": true,
             "EnableBloom": true,
             "SSRIntensity": 1.0,
-            "SSRMaxRoughness": 0.75
+            "SSRMaxRoughness": 0.6000000238418579
         }
     }
 }
