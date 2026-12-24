@@ -1,0 +1,78 @@
+AnimatorController:
+  DefaultState: Locomotion
+  SkeletonHandle: 50374183402773711
+  States:
+    - Name: Locomotion
+      MotionType: BlendSpace
+      MotionHandle: 11697517740244145388
+      AnimHandle: 11697517740244145388
+      EditorPos: [120, 120]
+    - Name: CrouchCover
+      MotionType: SkeletalAnimation
+      MotionHandle: 9782783666758318152
+      AnimHandle: 9782783666758318152
+      EditorPos: [380, 60]
+    - Name: GetUp
+      MotionType: SkeletalAnimation
+      MotionHandle: 3954206555306697212
+      AnimHandle: 3954206555306697212
+      EditorPos: [380, 200]
+  Params:
+    - Name: Strafe
+      Type: Float
+      Value: 0
+    - Name: Forward
+      Type: Float
+      Value: 0
+    - Name: IsGettingUp
+      Type: Bool
+      Value: false
+    - Name: IsCrouching
+      Type: Bool
+      Value: false
+  Transitions:
+    - From: Locomotion
+      To: CrouchCover
+      HasExitTime: false
+      ExitTime: 1
+      TransitionDuration: 0.18
+      Conditions:
+        - Param: IsCrouching
+          Op: Equals
+          Threshold: true
+    - From: CrouchCover
+      To: Locomotion
+      HasExitTime: false
+      ExitTime: 1
+      TransitionDuration: 0.18
+      Conditions:
+        - Param: IsCrouching
+          Op: Equals
+          Threshold: false
+    - From: Locomotion
+      To: GetUp
+      HasExitTime: false
+      ExitTime: 1
+      TransitionDuration: 0.12
+      Conditions:
+        - Param: IsGettingUp
+          Op: Equals
+          Threshold: true
+    - From: CrouchCover
+      To: GetUp
+      HasExitTime: false
+      ExitTime: 1
+      TransitionDuration: 0.12
+      Conditions:
+        - Param: IsGettingUp
+          Op: Equals
+          Threshold: true
+    - From: GetUp
+      To: Locomotion
+      HasExitTime: false
+      ExitTime: 1
+      TransitionDuration: 0.22
+      Conditions:
+        - Param: IsGettingUp
+          Op: Equals
+          Threshold: false

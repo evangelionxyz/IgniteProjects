@@ -1,0 +1,45 @@
+<rml>
+<head>
+    <title>Tactical Bot Gym HUD</title>
+    <link type="text/rcss" href="TacticalGymHUD.rcss"/>
+</head>
+<body>
+    <div id="hud-root">
+        <div id="top-bar">
+            <div class="title-badge">TACTICAL BOT GYM</div>
+            <div class="zone-strip">
+                <span class="zone-chip z1">W: Patrol &amp; Crowd</span>
+                <span class="zone-chip z2">N: Stealth &amp; Cover</span>
+                <span class="zone-chip z3">E: Locomotion &amp; IK</span>
+                <span class="zone-chip z4">S: Ragdoll Pit</span>
+            </div>
+            <div id="status-badge">READY</div>
+        </div>
+
+        <div id="crosshair">
+            <div class="ch-line ch-h-l"></div>
+            <div class="ch-line ch-h-r"></div>
+            <div class="ch-line ch-v-t"></div>
+            <div class="ch-line ch-v-b"></div>
+            <div class="ch-dot"></div>
+        </div>
+
+        <div id="bottom-bar">
+            <div class="controls-card">
+                <span class="ctrl"><b>WASD</b> Move</span>
+                <span class="ctrl"><b>Shift</b> Sprint</span>
+                <span class="ctrl"><b>Space</b> Jump</span>
+                <span class="ctrl"><b>RMB</b> Aim</span>
+                <span class="ctrl"><b>LMB</b> Shoot</span>
+                <span class="ctrl"><b>G / F</b> Radial Shove</span>
+                <span class="ctrl"><b>B</b> Toggle Barricade</span>
+                <span class="ctrl"><b>T</b> Slow-Mo 0.2x</span>
+            </div>
+            <div class="telemetry-card">
+                <span id="bot-count">Bots: 12</span>
+                <span id="slowmo-pill">1.0x</span>
+            </div>
+        </div>
+    </div>
+</body>
+</rml>

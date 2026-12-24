@@ -5,9 +5,9 @@
             "Shadows": 2,
             "GlobalIllumination": 3,
             "AmbientOcclusion": "SSAO",
-            "Reflections": 2,
+            "Reflections": 3,
             "ResolutionScale": 3,
-            "PostProcessing": 2
+            "PostProcessing": 3
         },
         "AntiAliasing": {
             "Method": 3,
@@ -29,7 +29,7 @@
             "EnableSSR": true,
             "EnableBloom": true,
             "SSRIntensity": 1.0,
-            "SSRMaxRoughness": 0.6000000238418579
+            "SSRMaxRoughness": 0.75
         }
     }
 }

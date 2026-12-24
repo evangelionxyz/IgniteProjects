@@ -1,0 +1,66 @@
+{
+    "BlendSpace": {
+        "SkeletonHandle": 50374183402773711,
+        "AxisXName": "Strafe",
+        "AxisYName": "Forward",
+        "AxisMin": [
+            -1.0,
+            -1.0
+        ],
+        "AxisMax": [
+            1.0,
+            1.0
+        ],
+        "GridDivisionsX": 10,
+        "GridDivisionsY": 10,
+        "SnapToGrid": false,
+        "SmoothingTimeX": 0.11999999731779099,
+        "SmoothingTimeY": 0.11999999731779099,
+        "SmoothingType": 5,
+        "DampingRatio": 1.0,
+        "Samples": [
+            {
+                "AnimationHandle": 1085981135701828747,
+                "Position": [
+                    0.0,
+                    0.0
+                ]
+            },
+            {
+                "AnimationHandle": 9250068117406647412,
+                "Position": [
+                    0.0,
+                    0.5
+                ]
+            },
+            {
+                "AnimationHandle": 15529408960103176541,
+                "Position": [
+                    0.0,
+                    1.0
+                ]
+            },
+            {
+                "AnimationHandle": 12152639944521415183,
+                "Position": [
+                    0.0,
+                    -0.6000000238418579
+                ]
+            },
+            {
+                "AnimationHandle": 16968429944470512945,
+                "Position": [
+                    -0.75,
+                    0.0
+                ]
+            },
+            {
+                "AnimationHandle": 12534604624348114473,
+                "Position": [
+                    0.75,
+                    0.0
+                ]
+            }
+        ]
+    }
+}

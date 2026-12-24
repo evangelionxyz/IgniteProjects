@@ -2,6 +2,11 @@
     "AssetRegistry": {
         "Assets": [
             {
+                "Handle": 50374183402773711,
+                "Type": "Skeleton",
+                "Filepath": "Assets/Characters/TacticalBot/Y Bot.ixskel"
+            },
+            {
                 "Handle": 91857657260551603,
                 "Type": "Texture",
                 "Filepath": "Assets/embedded_texture_0.png"
@@ -10,6 +15,21 @@
                 "Handle": 118959824587590657,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_17.png"
+            },
+            {
+                "Handle": 230443610956651152,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Zone2_Cover.ixmat"
+            },
+            {
+                "Handle": 291423312593932703,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Barricade.ixmat"
+            },
+            {
+                "Handle": 551652699516541200,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Zone1_Patrol.ixmat"
             },
             {
                 "Handle": 593540897443441148,
@@ -25,6 +45,26 @@
                 "Handle": 735621359313912792,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_6.png"
+            },
+            {
+                "Handle": 835292742306394996,
+                "Type": "SkeletalMesh",
+                "Filepath": "Assets/Characters/TacticalBot/Y Bot.skmesh"
+            },
+            {
+                "Handle": 930100633782765035,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_walk_backward.ixanim"
+            },
+            {
+                "Handle": 965045600133730646,
+                "Type": "Material",
+                "Filepath": "Assets/Characters/TacticalBot/Alpha_Joints_MAT.ixmat"
+            },
+            {
+                "Handle": 1085981135701828747,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_idle.ixanim"
             },
             {
                 "Handle": 1162140275891435166,
@@ -52,6 +92,11 @@
                 "Filepath": "Assets/Sponza/Material_6.ixmat"
             },
             {
+                "Handle": 1375037560880423846,
+                "Type": "AnimationMontage",
+                "Filepath": "Assets/Characters/TacticalBot/UpperBodyFlinch.mtg"
+            },
+            {
                 "Handle": 1443563618103618530,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_53.png"
@@ -60,6 +105,11 @@
                 "Handle": 1447387965786368793,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_10.png"
+            },
+            {
+                "Handle": 1450158640721405447,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_run.ixanim"
             },
             {
                 "Handle": 1472309917403791098,
@@ -72,9 +122,9 @@
                 "Filepath": "Assets/DefaultMeshes/embedded_texture_0.png"
             },
             {
-                "Handle": 1505620511514730110,
-                "Type": "Mesh",
-                "Filepath": "Assets/TestMesh/Duck.glb"
+                "Handle": 1587533396686957713,
+                "Type": "AnimationMontage",
+                "Filepath": "Assets/Characters/TacticalBot/UpperBodyShoot.mtg"
             },
             {
                 "Handle": 1964424733551290886,
@@ -87,6 +137,11 @@
                 "Filepath": "Assets/Sponza/embedded_texture_63.png"
             },
             {
+                "Handle": 2028964960488431049,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Zone3_IK.ixmat"
+            },
+            {
                 "Handle": 2085940850560591893,
                 "Type": "Scene",
                 "Filepath": "Assets/Scenes/Networking.ixscene"
@@ -97,9 +152,19 @@
                 "Filepath": "Assets/Sponza/Material_24.ixmat"
             },
             {
+                "Handle": 2276892869306404301,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_walk.ixanim"
+            },
+            {
                 "Handle": 2361768558102194268,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_19.png"
+            },
+            {
+                "Handle": 2377816540031924742,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Zone1_Patrol.ixmat"
             },
             {
                 "Handle": 2484349401676615013,
@@ -117,6 +182,11 @@
                 "Filepath": "Assets/Sponza/Material_5.ixmat"
             },
             {
+                "Handle": 2750766515689768631,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Wall_Concrete.ixmat"
+            },
+            {
                 "Handle": 2763499656895830269,
                 "Type": "Texture",
                 "Filepath": "Assets/embedded_texture_3.png"
@@ -125,6 +195,21 @@
                 "Handle": 2769900563016859431,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_45.png"
+            },
+            {
+                "Handle": 2787892616510842012,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Floor_Slate.ixmat"
+            },
+            {
+                "Handle": 2901860263427263034,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Barricade.ixmat"
+            },
+            {
+                "Handle": 2960523672315364077,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_strafe_right.ixanim"
             },
             {
                 "Handle": 3150317270049906873,
@@ -142,6 +227,11 @@
                 "Filepath": "Assets/TestMesh/Material_29.ixmat"
             },
             {
+                "Handle": 3253816531890674433,
+                "Type": "AnimatorController",
+                "Filepath": "Assets/Characters/TacticalBot/TacticalBotAnimator.ac"
+            },
+            {
                 "Handle": 3633477008322733985,
                 "Type": "StaticMesh",
                 "Filepath": "Assets/DamagedHelmet.mesh"
@@ -157,6 +247,26 @@
                 "Filepath": "Assets/Sponza/embedded_texture_67.png"
             },
             {
+                "Handle": 3825753969663252347,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/upper_shoot.ixanim"
+            },
+            {
+                "Handle": 3835076808930101790,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Zone2_Cover.ixmat"
+            },
+            {
+                "Handle": 3954206555306697212,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_kneel_to_stand.ixanim"
+            },
+            {
+                "Handle": 3996525352525796806,
+                "Type": "AnimatorController",
+                "Filepath": "Assets/Characters/TacticalBot/TacticalBotAnimator.ac"
+            },
+            {
                 "Handle": 4199778647641968268,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_37.png"
@@ -165,6 +275,16 @@
                 "Handle": 4209700926296928126,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_46.png"
+            },
+            {
+                "Handle": 4215675516958108462,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_walk.ixanim"
+            },
+            {
+                "Handle": 4223785999200819172,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/upper_shoot.ixanim"
             },
             {
                 "Handle": 4227723959825672890,
@@ -187,6 +307,11 @@
                 "Filepath": "Assets/Sponza/embedded_texture_61.png"
             },
             {
+                "Handle": 4537538678881386632,
+                "Type": "Material",
+                "Filepath": "Assets/Characters/TacticalBot/Alpha_Body_MAT.ixmat"
+            },
+            {
                 "Handle": 4543434279417117728,
                 "Type": "Material",
                 "Filepath": "Assets/TestMesh/Material_22.ixmat"
@@ -195,6 +320,11 @@
                 "Handle": 4609901468786164921,
                 "Type": "Scene",
                 "Filepath": "Assets/Scenes/Empty.ixscene"
+            },
+            {
+                "Handle": 4925562993029650861,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_kneel_to_stand.ixanim"
             },
             {
                 "Handle": 5013517513812892351,
@@ -217,9 +347,24 @@
                 "Filepath": "Assets/TestMesh/blinn3-fx.ixmat"
             },
             {
+                "Handle": 5180211302038787530,
+                "Type": "AnimationMontage",
+                "Filepath": "Assets/Characters/TacticalBot/UpperBodyShoot.mtg"
+            },
+            {
                 "Handle": 5541647193036711178,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_21.png"
+            },
+            {
+                "Handle": 5547258482138267268,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_walk_backward.ixanim"
+            },
+            {
+                "Handle": 5639900999154914009,
+                "Type": "BlendSpace",
+                "Filepath": "Assets/Characters/TacticalBot/TacticalLocomotion.bsp"
             },
             {
                 "Handle": 5744073919223715488,
@@ -232,9 +377,24 @@
                 "Filepath": "Assets/Sponza/embedded_texture_39.png"
             },
             {
+                "Handle": 6340519544003733075,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/upper_flinch.ixanim"
+            },
+            {
+                "Handle": 6424381091205065277,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Player_Suit.ixmat"
+            },
+            {
                 "Handle": 6579843305901299697,
                 "Type": "Material",
                 "Filepath": "Assets/Material_MR.ixmat"
+            },
+            {
+                "Handle": 6634305278806297588,
+                "Type": "AnimatorController",
+                "Filepath": "Assets/Characters/TacticalBot/TacticalBotAnimator.ac"
             },
             {
                 "Handle": 6685572040349999322,
@@ -245,6 +405,11 @@
                 "Handle": 6708331448083821981,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_33.png"
+            },
+            {
+                "Handle": 6828331524509204049,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_idle.ixanim"
             },
             {
                 "Handle": 6960894408258769096,
@@ -260,6 +425,11 @@
                 "Handle": 7096751368943551607,
                 "Type": "Material",
                 "Filepath": "Assets/TestMesh/Material_21.ixmat"
+            },
+            {
+                "Handle": 7215548741467870352,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_kneeling_idle.ixanim"
             },
             {
                 "Handle": 7252786398194891047,
@@ -287,6 +457,21 @@
                 "Filepath": "Assets/Sponza/Material_22.ixmat"
             },
             {
+                "Handle": 7698548035042052879,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_kneeling_idle.ixanim"
+            },
+            {
+                "Handle": 7761214683318890358,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/upper_shoot.ixanim"
+            },
+            {
+                "Handle": 7853509504221016875,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_kneel_to_stand.ixanim"
+            },
+            {
                 "Handle": 7880776331986431709,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_25.png"
@@ -300,6 +485,16 @@
                 "Handle": 7987720558310186221,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_66.png"
+            },
+            {
+                "Handle": 8296953733773302985,
+                "Type": "AnimationMontage",
+                "Filepath": "Assets/Characters/TacticalBot/UpperBodyShoot.mtg"
+            },
+            {
+                "Handle": 8450765984950120224,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Player_Suit.ixmat"
             },
             {
                 "Handle": 8581625615703982825,
@@ -322,9 +517,34 @@
                 "Filepath": "Assets/Sponza/embedded_texture_38.png"
             },
             {
+                "Handle": 8881789385628052869,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Wall_Concrete.ixmat"
+            },
+            {
+                "Handle": 9014231303917404019,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Zone4_Ragdoll.ixmat"
+            },
+            {
                 "Handle": 9136142690863996801,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_64.png"
+            },
+            {
+                "Handle": 9250068117406647412,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_walk.ixanim"
+            },
+            {
+                "Handle": 9298503872006369864,
+                "Type": "LuaScript",
+                "Filepath": "Scripts/GymPlayerController.lua"
+            },
+            {
+                "Handle": 9314408695578601251,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_strafe_left.ixanim"
             },
             {
                 "Handle": 9364792932934290568,
@@ -337,6 +557,11 @@
                 "Filepath": "Assets/Sponza/Material_2.ixmat"
             },
             {
+                "Handle": 9560796895137710074,
+                "Type": "BlendSpace",
+                "Filepath": "Assets/Characters/TacticalBot/TacticalLocomotion.bsp"
+            },
+            {
                 "Handle": 9610570333213541610,
                 "Type": "Material",
                 "Filepath": "Assets/TestMesh/Material_20.ixmat"
@@ -345,6 +570,16 @@
                 "Handle": 9654596542682338869,
                 "Type": "Material",
                 "Filepath": "Assets/DefaultMeshes/Cube.ixmat"
+            },
+            {
+                "Handle": 9766981247364555382,
+                "Type": "Scene",
+                "Filepath": "Assets/Scenes/AI_Anim_Ragdoll_Gym.ixscene"
+            },
+            {
+                "Handle": 9782783666758318152,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_kneeling_idle.ixanim"
             },
             {
                 "Handle": 9803849036179924038,
@@ -367,9 +602,24 @@
                 "Filepath": "Assets/Sponza/Material_4.ixmat"
             },
             {
+                "Handle": 10064216468685564022,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/upper_flinch.ixanim"
+            },
+            {
+                "Handle": 10072787094091562393,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Player_Suit.ixmat"
+            },
+            {
                 "Handle": 10083762530802976036,
                 "Type": "Material",
                 "Filepath": "Assets/TestMesh/Material_28.ixmat"
+            },
+            {
+                "Handle": 10127073434095937518,
+                "Type": "LuaScript",
+                "Filepath": "Scripts/GymDirector.lua"
             },
             {
                 "Handle": 10147386788782859894,
@@ -380,6 +630,11 @@
                 "Handle": 10249316627238553532,
                 "Type": "Material",
                 "Filepath": "Assets/TestMesh/Material_25.ixmat"
+            },
+            {
+                "Handle": 10300428519101293091,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_strafe_left.ixanim"
             },
             {
                 "Handle": 10334331860859812843,
@@ -400,6 +655,11 @@
                 "Handle": 10392593788845506246,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_7.png"
+            },
+            {
+                "Handle": 10447020262679581970,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_strafe_right.ixanim"
             },
             {
                 "Handle": 10461044929931849324,
@@ -427,6 +687,16 @@
                 "Filepath": "Scripts/TestScript.lua"
             },
             {
+                "Handle": 10654584123391268553,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/upper_flinch.ixanim"
+            },
+            {
+                "Handle": 10727768323462924404,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Zone4_Ragdoll.ixmat"
+            },
+            {
                 "Handle": 10799101581365009665,
                 "Type": "Material",
                 "Filepath": "Assets/Sponza/Material_10.ixmat"
@@ -442,9 +712,19 @@
                 "Filepath": "Assets/Sponza/embedded_texture_20.png"
             },
             {
+                "Handle": 11139864989052463148,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Floor_Slate.ixmat"
+            },
+            {
                 "Handle": 11273436453786848709,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_60.png"
+            },
+            {
+                "Handle": 11455290063988087179,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Zone1_Patrol.ixmat"
             },
             {
                 "Handle": 11463160152154607582,
@@ -457,6 +737,16 @@
                 "Filepath": "Assets/Sponza/embedded_texture_34.png"
             },
             {
+                "Handle": 11697517740244145388,
+                "Type": "BlendSpace",
+                "Filepath": "Assets/Characters/TacticalBot/TacticalLocomotion.bsp"
+            },
+            {
+                "Handle": 11762780453543639401,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Floor_Slate.ixmat"
+            },
+            {
                 "Handle": 11828483894726676696,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_48.png"
@@ -465,6 +755,11 @@
                 "Handle": 11899749477298410148,
                 "Type": "Material",
                 "Filepath": "Assets/Sponza/Material_3.ixmat"
+            },
+            {
+                "Handle": 12152639944521415183,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_walk_backward.ixanim"
             },
             {
                 "Handle": 12182522038947470230,
@@ -485,6 +780,16 @@
                 "Handle": 12487124152484944888,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_49.png"
+            },
+            {
+                "Handle": 12534604624348114473,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_strafe_right.ixanim"
+            },
+            {
+                "Handle": 12610284803873739377,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Zone4_Ragdoll.ixmat"
             },
             {
                 "Handle": 12631506277302552200,
@@ -527,6 +832,11 @@
                 "Filepath": "Assets/Sponza/embedded_texture_62.png"
             },
             {
+                "Handle": 13662243209019591210,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Zone3_IK.ixmat"
+            },
+            {
                 "Handle": 13696660838990010678,
                 "Type": "Material",
                 "Filepath": "Assets/TestMesh/Material_26.ixmat"
@@ -542,14 +852,34 @@
                 "Filepath": "Assets/Sponza/embedded_texture_22.png"
             },
             {
+                "Handle": 14064125168184075460,
+                "Type": "AnimationMontage",
+                "Filepath": "Assets/Characters/TacticalBot/UpperBodyFlinch.mtg"
+            },
+            {
                 "Handle": 14222743365000296554,
                 "Type": "Texture",
                 "Filepath": "Assets/TestMesh/embedded_texture_0.png"
             },
             {
+                "Handle": 14292470033613536004,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Zone3_IK.ixmat"
+            },
+            {
                 "Handle": 14349931551767709707,
                 "Type": "StaticMesh",
                 "Filepath": "Assets/TestMesh/Duck.mesh"
+            },
+            {
+                "Handle": 14387759475549956285,
+                "Type": "RmlStyleSheet",
+                "Filepath": "Assets/UI/TacticalGymHUD.rcss"
+            },
+            {
+                "Handle": 14485176607188154072,
+                "Type": "LuaScript",
+                "Filepath": "Scripts/TacticalBotAI.lua"
             },
             {
                 "Handle": 14514980270823801148,
@@ -592,9 +922,34 @@
                 "Filepath": "Assets/embedded_texture_4.png"
             },
             {
+                "Handle": 15113421193981086956,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Wall_Concrete.ixmat"
+            },
+            {
+                "Handle": 15156850113474385508,
+                "Type": "AnimationMontage",
+                "Filepath": "Assets/Characters/TacticalBot/UpperBodyFlinch.mtg"
+            },
+            {
+                "Handle": 15269597899515700173,
+                "Type": "RmlDocument",
+                "Filepath": "Assets/UI/TacticalGymHUD.rml"
+            },
+            {
                 "Handle": 15411257794548044193,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_36.png"
+            },
+            {
+                "Handle": 15529408960103176541,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_run.ixanim"
+            },
+            {
+                "Handle": 15653653724531208306,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Barricade.ixmat"
             },
             {
                 "Handle": 15854530735240734238,
@@ -612,6 +967,16 @@
                 "Filepath": "Assets/Scenes/TestScene.ixscene"
             },
             {
+                "Handle": 16331860204038842122,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_idle.ixanim"
+            },
+            {
+                "Handle": 16649479468589221335,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/TacticalGym/Gym_Zone2_Cover.ixmat"
+            },
+            {
                 "Handle": 16712633555047870114,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_32.png"
@@ -620,6 +985,11 @@
                 "Handle": 16922176409385124477,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_24.png"
+            },
+            {
+                "Handle": 16968429944470512945,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_strafe_left.ixanim"
             },
             {
                 "Handle": 17079275807141609822,
@@ -637,11 +1007,6 @@
                 "Filepath": "Assets/Sponza/embedded_texture_16.png"
             },
             {
-                "Handle": 17697427429416110452,
-                "Type": "Mesh",
-                "Filepath": "Assets/TestMesh/DamagedHelmet.glb"
-            },
-            {
                 "Handle": 17858712929102491853,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_5.png"
@@ -650,6 +1015,11 @@
                 "Handle": 17939699747549790000,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_31.png"
+            },
+            {
+                "Handle": 18132988410578755032,
+                "Type": "SkeletalAnimation",
+                "Filepath": "Assets/Characters/TacticalBot/pistol_run.ixanim"
             },
             {
                 "Handle": 18225615334509819470,

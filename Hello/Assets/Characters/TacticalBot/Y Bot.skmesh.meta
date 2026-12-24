@@ -1,0 +1,10 @@
+{
+    "Version": 4096,
+    "ASSET_HANDLE": 835292742306394996,
+    "ASSET_TYPE": "SkeletalMesh",
+    "DATA": {
+        "ImportMaterials": true,
+        "ImportSkeleton": true,
+        "ImportAnimations": false
+    }
+}

@@ -3,8 +3,9 @@
         "Version": 4096,
         "Name": "Hello",
         "AssetPath": "Assets",
+        "ScriptsPath": "Scripts",
         "AssetRegistry": "AssetRegistry.ixreg",
-        "DefaultSceneHandle": 16103731715334567891,
+        "DefaultSceneHandle": 9766981247364555382,
         "Configuration": "Debug",
         "Physics": {
             "Gravity": [

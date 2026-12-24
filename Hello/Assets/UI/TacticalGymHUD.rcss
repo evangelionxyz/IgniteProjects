@@ -1,0 +1,128 @@
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: "Geist";
+    color: #e6ecf5;
+}
+
+#hud-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+#top-bar {
+    position: absolute;
+    top: 14px;
+    left: 18px;
+    right: 18px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.title-badge {
+    padding: 8px 16px;
+    background-color: rgba(12, 18, 28, 225);
+    border: 2px rgba(64, 180, 255, 200);
+    border-radius: 6px;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #82d4ff;
+}
+
+.zone-strip {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.zone-chip {
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 17px;
+    background-color: rgba(12, 18, 28, 210);
+    border: 1px rgba(255, 255, 255, 65);
+}
+
+.zone-chip.z1 { color: #56e3ff; border-color: rgba(86, 227, 255, 160); }
+.zone-chip.z2 { color: #ffd156; border-color: rgba(255, 209, 86, 160); }
+.zone-chip.z3 { color: #6eff8d; border-color: rgba(110, 255, 141, 160); }
+.zone-chip.z4 { color: #ff8052; border-color: rgba(255, 128, 82, 160); }
+
+#status-badge {
+    padding: 8px 16px;
+    background-color: rgba(12, 18, 28, 225);
+    border: 2px rgba(110, 255, 141, 180);
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #7aff99;
+}
+
+#crosshair {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 24px;
+    height: 24px;
+    margin-left: -12px;
+    margin-top: -12px;
+}
+
+.ch-dot {
+    position: absolute;
+    left: 11px;
+    top: 11px;
+    width: 2px;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 235);
+}
+
+.ch-line {
+    position: absolute;
+    background-color: rgba(116, 204, 255, 215);
+}
+
+.ch-h-l { left: 1px; top: 11px; width: 6px; height: 2px; }
+.ch-h-r { right: 1px; top: 11px; width: 6px; height: 2px; }
+.ch-v-t { left: 11px; top: 1px; width: 2px; height: 6px; }
+.ch-v-b { left: 11px; bottom: 1px; width: 2px; height: 6px; }
+
+#bottom-bar {
+    position: absolute;
+    bottom: 14px;
+    left: 18px;
+    right: 18px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.controls-card, .telemetry-card {
+    padding: 8px 16px;
+    background-color: rgba(12, 18, 28, 225);
+    border: 1px rgba(255, 255, 255, 70);
+    border-radius: 6px;
+    font-size: 17px;
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+}
+
+.ctrl b {
+    color: #74ccff;
+}
+
+#slowmo-pill {
+    color: #ffd156;
+    font-weight: bold;
+}
