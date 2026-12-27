@@ -4448,7 +4448,7 @@
                         "FXAAEdgeThreshold": 0.06300000101327896,
                         "FXAAEdgeThresholdMin": 0.08330000191926956,
                         "TonemapMode": 2,
-                        "UpscalingMode": 0,
+                        "UpscalingMode": 3,
                         "UpscaleSharpness": 0.25,
                         "RenderScale": 1.0,
                         "ColorGrading": {
@@ -6378,6 +6378,263 @@
                     "TotalMass": 72.0,
                     "BlendWeight": 1.0,
                     "PhysicsLayer": 0
+                }
+            },
+            {
+                "ID": 18438998217337774987,
+                "Name": "Empty Entity",
+                "Type": "Node",
+                "Parent": 0,
+                "Order": 17,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "WorldRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "WorldScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ],
+                    "LocalTranslation": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "LocalRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "LocalScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                }
+            },
+            {
+                "ID": 9636130940914693934,
+                "Name": "Cube",
+                "Type": "Node | Mesh",
+                "Parent": 18438998217337774987,
+                "Order": 0,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.5,
+                        2.5,
+                        7.5
+                    ],
+                    "WorldRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "WorldScale": [
+                        7.5,
+                        4.921875,
+                        0.5
+                    ],
+                    "LocalTranslation": [
+                        0.5,
+                        2.5,
+                        7.5
+                    ],
+                    "LocalRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "LocalScale": [
+                        7.5,
+                        4.921875,
+                        0.5
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                },
+                "StaticMesh": {
+                    "Handle": 5280275259340444489
+                }
+            },
+            {
+                "ID": 1099650097224922231,
+                "Name": "Cube (2)",
+                "Type": "Node | Mesh",
+                "Parent": 18438998217337774987,
+                "Order": 1,
+                "Transform": {
+                    "WorldTranslation": [
+                        3.9434516429901123,
+                        2.5,
+                        5.0
+                    ],
+                    "WorldRotation": [
+                        5.619579468429947e-08,
+                        0.7071067094802856,
+                        -5.6195787578872114e-08,
+                        0.7071068286895752
+                    ],
+                    "WorldScale": [
+                        5.72043514251709,
+                        4.921875,
+                        0.49999991059303284
+                    ],
+                    "LocalTranslation": [
+                        3.9434516429901123,
+                        2.5,
+                        5.0
+                    ],
+                    "LocalRotation": [
+                        5.619579468429947e-08,
+                        0.7071067690849304,
+                        -5.619579468429947e-08,
+                        0.7071067690849304
+                    ],
+                    "LocalScale": [
+                        5.720435619354248,
+                        4.921875,
+                        0.4999999403953552
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                },
+                "StaticMesh": {
+                    "Handle": 5280275259340444489
+                }
+            },
+            {
+                "ID": 2260073023969924061,
+                "Name": "Cube (3)",
+                "Type": "Node | Mesh",
+                "Parent": 18438998217337774987,
+                "Order": 2,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.49999991059303284,
+                        5.175731658935547,
+                        5.0
+                    ],
+                    "WorldRotation": [
+                        -0.5,
+                        0.5,
+                        0.4999999403953552,
+                        0.5000000596046448
+                    ],
+                    "WorldScale": [
+                        5.7308173179626465,
+                        7.6476216316223145,
+                        0.4999997615814209
+                    ],
+                    "LocalTranslation": [
+                        0.49999991059303284,
+                        5.175731658935547,
+                        5.0
+                    ],
+                    "LocalRotation": [
+                        -0.4999999701976776,
+                        0.4999999701976776,
+                        0.4999999701976776,
+                        0.4999999701976776
+                    ],
+                    "LocalScale": [
+                        5.730817794799805,
+                        7.647622585296631,
+                        0.4999998211860657
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                },
+                "StaticMesh": {
+                    "Handle": 5280275259340444489
+                }
+            },
+            {
+                "ID": 15439944051713179267,
+                "Name": "Cube (1)",
+                "Type": "Node | Mesh",
+                "Parent": 18438998217337774987,
+                "Order": 3,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.5,
+                        2.5,
+                        2.5
+                    ],
+                    "WorldRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "WorldScale": [
+                        7.5,
+                        4.921875,
+                        0.5
+                    ],
+                    "LocalTranslation": [
+                        0.5,
+                        2.5,
+                        2.5
+                    ],
+                    "LocalRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "LocalScale": [
+                        7.5,
+                        4.921875,
+                        0.5
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                },
+                "StaticMesh": {
+                    "Handle": 5280275259340444489
                 }
             }
         ]
