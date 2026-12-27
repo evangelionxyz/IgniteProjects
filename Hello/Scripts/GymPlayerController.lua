@@ -9,12 +9,14 @@ script.radial_impulse = Ignite.SerializeField(68.0):range(20.0, 180.0):tooltip("
 script.gunshot_alert_radius = Ignite.SerializeField(24.0):range(5.0, 60.0):tooltip("Gunshot AI hearing radius")
 
 local yaw = 0.0
-local pitch = -0.22
+local pitch = -0.06
 local fire_cooldown = 0.0
 local shove_cooldown = 0.0
 local last_mouse = nil
 local key_b_down = false
 local key_t_down = false
+local key_esc_down = false
+local menu_open = false
 local tracer_timer = 0.0
 local tracer_a = nil
 local tracer_b = nil
@@ -70,6 +72,18 @@ end
 function script.on_create(entity)
     Ignite.Log("[GymPlayer] Initialized 3rd-person Tactical Bot Gym controller")
     last_mouse = Ignite.Input.GetMousePosition()
+    menu_open = false
+    _G.GymIsMenuOpen = function()
+        return menu_open
+    end
+    _G.GymSetMenuOpen = function(open)
+        menu_open = open and true or false
+        if Ignite.Input.SetCursorMode then
+            Ignite.Input.SetCursorMode(menu_open and "Normal" or "Disabled")
+        end
+        last_mouse = Ignite.Input.GetMousePosition()
+        Ignite.Log("[GymPlayer] Menu open -> " .. tostring(menu_open))
+    end
     -- Expose global helper so GymDirector can reuse radial knockback cleanly
     _G.GymTriggerRadialImpulse = function(origin, radius, strength)
         local bots = get_bots()
@@ -92,6 +106,18 @@ function script.on_create(entity)
 end
 
 function script.on_update(entity, dt)
+    -- ESC toggles script-driven cursor menu WITHOUT pausing the scene
+    local esc_now = Ignite.Input.IsKeyPressed(Ignite.Key.Escape)
+    if esc_now and not key_esc_down then
+        _G.GymSetMenuOpen(not menu_open)
+    end
+    key_esc_down = esc_now
+
+    if menu_open then
+        last_mouse = Ignite.Input.GetMousePosition()
+        return
+    end
+
     fire_cooldown = math.max(0.0, fire_cooldown - dt)
     shove_cooldown = math.max(0.0, shove_cooldown - dt)
     if tracer_timer > 0.0 then
@@ -104,15 +130,20 @@ function script.on_update(entity, dt)
     local tr = entity:get_transform()
     local pos = tr.position
 
-    -- Smooth mouse orbit when RMB or LMB is used, or gentle delta turning
+    -- Free 360 mouse look when cursor is locked (CursorMode.Disabled == 2), or RMB drag fallback
+    local cursor_mode = Ignite.Input.GetCursorMode and Ignite.Input.GetCursorMode() or 0
     local mp = Ignite.Input.GetMousePosition()
-    if last_mouse and mp then
+    if cursor_mode == 2 then
+        local delta = Ignite.Input.GetMouseDelta and Ignite.Input.GetMouseDelta() or nil
+        if delta then
+            yaw = yaw - delta.x * 0.0045
+            pitch = Ignite.Math.Clamp(pitch - delta.y * 0.0035, -0.85, 0.45)
+        end
+    elseif last_mouse and mp and Ignite.Input.IsMouseButtonPressed(Ignite.Mouse.Right) then
         local dx = mp.x - last_mouse.x
         local dy = mp.y - last_mouse.y
-        if Ignite.Input.IsMouseButtonPressed(Ignite.Mouse.Right) then
-            yaw = yaw - dx * 0.0045
-            pitch = Ignite.Math.Clamp(pitch - dy * 0.0035, -0.85, 0.45)
-        end
+        yaw = yaw - dx * 0.0045
+        pitch = Ignite.Math.Clamp(pitch - dy * 0.0035, -0.85, 0.45)
     end
     last_mouse = mp
 
@@ -149,7 +180,7 @@ function script.on_update(entity, dt)
         tr.position = pos + move * dt
     end
 
-    -- 3rd-person orbit camera with ADS zoom on RMB
+    -- 3rd-person orbit camera with level ADS zoom on RMB (aligned straight with crosshair ray)
     local cam_ent = Ignite.FindEntityByName("PlayerCamera")
     local cam_origin = pos + Ignite.Vec3(0.0, 1.85, 0.0)
     local cam_dir = Ignite.Vec3(
@@ -157,14 +188,15 @@ function script.on_update(entity, dt)
         math.sin(pitch),
         math.cos(yaw) * math.cos(pitch)
     ):normalized()
+    local dist = is_aiming and 2.6 or 5.2
+    local shoulder = right * (is_aiming and 0.65 or 0.45)
+    local eye = cam_origin + shoulder + Ignite.Vec3(0.0, 0.2, 0.0)
 
     if cam_ent and cam_ent:is_valid() then
         local cam_tr = cam_ent:get_transform()
-        local dist = is_aiming and 2.6 or 5.2
-        local shoulder = right * (is_aiming and 0.65 or 0.45)
-        local target_cam_pos = cam_origin + shoulder - cam_dir * dist + Ignite.Vec3(0.0, 0.35, 0.0)
+        local target_cam_pos = eye - cam_dir * dist
         cam_tr.position = cam_tr.position:lerp(target_cam_pos, Ignite.Math.Clamp(dt * 12.0, 0.0, 1.0))
-        cam_tr:look_at(cam_origin + cam_dir * 12.0 + shoulder * 0.5)
+        cam_tr:look_at(eye + cam_dir * 40.0)
         if cam_ent:has_component("Camera") then
             local cam = cam_ent:get_component("Camera")
             local target_fov = is_aiming and 44.0 or 62.0
@@ -172,12 +204,12 @@ function script.on_update(entity, dt)
         end
     end
 
-    -- LMB: Raycast shoot with tracer + gunshot sound alert + localized ragdoll impulse / upper-body flinch
+    -- LMB: Raycast shoot straight along the center crosshair ray (eye + cam_dir)
     if Ignite.Input.IsMouseButtonPressed(Ignite.Mouse.Left) and fire_cooldown <= 0.0 then
         fire_cooldown = 0.22
         local muzzle = pos + Ignite.Vec3(0.0, 1.45, 0.0) + right * 0.25 + fwd * 0.55
-        local hit = Ignite.Physics.Raycast(cam_origin, cam_dir, 60.0)
-        local end_pt = muzzle + cam_dir * 45.0
+        local hit = Ignite.Physics.Raycast(eye, cam_dir, 60.0)
+        local end_pt = eye + cam_dir * 45.0
         if hit and hit.hit then
             end_pt = hit.point
             local hit_ent = hit.entity

@@ -33,10 +33,23 @@
                 <span class="ctrl"><b>G/F</b> Shove</span>
                 <span class="ctrl"><b>B</b> Barricade</span>
                 <span class="ctrl"><b>T</b> Slow-Mo</span>
+                <span class="ctrl"><b>ESC</b> Menu</span>
             </div>
             <div class="telemetry-card">
                 <span id="bot-count">Bots: 12</span>
                 <span id="slowmo-pill">1.0x</span>
+            </div>
+        </div>
+
+        <div id="pause-overlay">
+            <div id="pause-card">
+                <div id="pause-title">MENU</div>
+                <div id="pause-subtitle">Cursor unlocked — click HUD buttons or press ESC to return</div>
+                <div id="pause-actions">
+                    <button id="btn-resume" class="pause-btn primary">Resume (ESC)</button>
+                    <button id="btn-toggle-sim-pause" class="pause-btn">Pause Sim</button>
+                    <button id="btn-pause-reset" class="pause-btn">Reset</button>
+                </div>
             </div>
         </div>
     </div>

@@ -10,7 +10,6 @@ local offset = {}
 
 function script.on_create(entity)
     Ignite.Log("Creating entity " .. entity.name)
-
     transform = entity:get_component("Transform")
     offset = transform.position
 end

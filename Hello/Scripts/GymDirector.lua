@@ -9,6 +9,22 @@ local wave_counter = 0
 local ui_bound = false
 local hud_widget = nil
 local hud_refresh_timer = 0.0
+local last_menu_open = false
+local last_sim_paused = false
+
+local function update_menu_overlay(open)
+    if not hud_widget then return end
+    if hud_widget.set_style then
+        hud_widget:set_style("pause-overlay", "display", open and "flex" or "none")
+    elseif hud_widget.set_visible then
+        hud_widget:set_visible("pause-overlay", open)
+    end
+end
+
+local function update_sim_pause_label(paused)
+    if not hud_widget then return end
+    hud_widget:set_text("btn-toggle-sim-pause", paused and "Resume Sim" or "Pause Sim")
+end
 
 local function count_bots()
     local all = Ignite.GetEntitiesWith("BehaviorTree")
@@ -111,7 +127,36 @@ local function bind_hud_controls()
         hud_widget:set_text("status-badge", "RESET")
         update_hud_telemetry()
     end)
+    hud_widget:on_click("btn-resume", function()
+        if _G.GymSetMenuOpen then
+            _G.GymSetMenuOpen(false)
+        end
+        last_menu_open = false
+        update_menu_overlay(false)
+    end)
+    hud_widget:on_click("btn-toggle-sim-pause", function()
+        Ignite.Scene.ToggleGameplayPause()
+        last_sim_paused = Ignite.Scene.IsGameplayPaused()
+        update_sim_pause_label(last_sim_paused)
+    end)
+    hud_widget:on_click("btn-pause-reset", function()
+        Ignite.Scene.SetTimeScale(1.0)
+        set_barricade_state(false)
+        Ignite.Scene.SetGameplayPaused(false)
+        last_sim_paused = false
+        update_sim_pause_label(false)
+        if _G.GymSetMenuOpen then
+            _G.GymSetMenuOpen(false)
+        end
+        last_menu_open = false
+        update_menu_overlay(false)
+        update_hud_telemetry()
+    end)
     ui_bound = true
+    last_menu_open = _G.GymIsMenuOpen and _G.GymIsMenuOpen() or false
+    last_sim_paused = Ignite.Scene.IsGameplayPaused()
+    update_menu_overlay(last_menu_open)
+    update_sim_pause_label(last_sim_paused)
     update_hud_telemetry()
 end
 
@@ -127,6 +172,16 @@ end
 function script.on_update(entity, dt)
     if not ui_bound then
         bind_hud_controls()
+    end
+    local menu_open = _G.GymIsMenuOpen and _G.GymIsMenuOpen() or false
+    if menu_open ~= last_menu_open then
+        last_menu_open = menu_open
+        update_menu_overlay(menu_open)
+    end
+    local sim_paused = Ignite.Scene.IsGameplayPaused()
+    if sim_paused ~= last_sim_paused then
+        last_sim_paused = sim_paused
+        update_sim_pause_label(sim_paused)
     end
     hud_refresh_timer = hud_refresh_timer + dt
     if hud_refresh_timer >= 0.25 then

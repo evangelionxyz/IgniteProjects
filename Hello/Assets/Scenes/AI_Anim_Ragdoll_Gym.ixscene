@@ -4448,7 +4448,7 @@
                         "FXAAEdgeThreshold": 0.06300000101327896,
                         "FXAAEdgeThresholdMin": 0.08330000191926956,
                         "TonemapMode": 2,
-                        "UpscalingMode": 3,
+                        "UpscalingMode": 0,
                         "UpscaleSharpness": 0.25,
                         "RenderScale": 1.0,
                         "ColorGrading": {
