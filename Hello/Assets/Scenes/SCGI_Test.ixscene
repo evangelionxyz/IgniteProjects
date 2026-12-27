@@ -1,0 +1,698 @@
+{
+    "Scene": {
+        "Version": 4096,
+        "Entities": [
+            {
+                "ID": 18438998217337774987,
+                "Name": "Group",
+                "Type": "Node",
+                "Parent": 0,
+                "Order": 0,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "WorldRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "WorldScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ],
+                    "LocalTranslation": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "LocalRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "LocalScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                }
+            },
+            {
+                "ID": 9636130940914693934,
+                "Name": "Cube",
+                "Type": "Node | Mesh",
+                "Parent": 18438998217337774987,
+                "Order": 0,
+                "Transform": {
+                    "WorldTranslation": [
+                        -2.1391372680664063,
+                        2.5,
+                        1.6391372680664063
+                    ],
+                    "WorldRotation": [
+                        5.619579468429947e-08,
+                        -0.7071067094802856,
+                        5.6195787578872114e-08,
+                        0.7071068286895752
+                    ],
+                    "WorldScale": [
+                        7.499999523162842,
+                        4.921875,
+                        0.4999999701976776
+                    ],
+                    "LocalTranslation": [
+                        -2.1391372680664063,
+                        2.5,
+                        1.6391372680664063
+                    ],
+                    "LocalRotation": [
+                        5.619579468429947e-08,
+                        -0.7071067690849304,
+                        5.619579468429947e-08,
+                        0.7071067690849304
+                    ],
+                    "LocalScale": [
+                        7.5,
+                        4.921875,
+                        0.5
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                },
+                "StaticMesh": {
+                    "Handle": 5280275259340444489,
+                    "MaterialOverrides": [
+                        17947894908250733440
+                    ]
+                }
+            },
+            {
+                "ID": 1099650097224922231,
+                "Name": "Cube (2)",
+                "Type": "Node | Mesh",
+                "Parent": 18438998217337774987,
+                "Order": 1,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.3608626127243042,
+                        2.5,
+                        5.0825886726379395
+                    ],
+                    "WorldRotation": [
+                        7.94728478581419e-08,
+                        -1.1126266485916858e-07,
+                        8.842360742537195e-15,
+                        1.0
+                    ],
+                    "WorldScale": [
+                        5.720435619354248,
+                        4.921875,
+                        0.4999999403953552
+                    ],
+                    "LocalTranslation": [
+                        0.3608626127243042,
+                        2.5,
+                        5.0825886726379395
+                    ],
+                    "LocalRotation": [
+                        7.94728478581419e-08,
+                        -1.1126266485916858e-07,
+                        8.842360742537195e-15,
+                        1.0
+                    ],
+                    "LocalScale": [
+                        5.720435619354248,
+                        4.921875,
+                        0.4999999403953552
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                },
+                "StaticMesh": {
+                    "Handle": 5280275259340444489,
+                    "MaterialOverrides": [
+                        12239371976475872222
+                    ]
+                }
+            },
+            {
+                "ID": 2260073023969924061,
+                "Name": "Cube (3)",
+                "Type": "Node | Mesh",
+                "Parent": 18438998217337774987,
+                "Order": 2,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.36086273193359375,
+                        4.763885498046875,
+                        1.639136791229248
+                    ],
+                    "WorldRotation": [
+                        -0.7071067690849304,
+                        -5.760115939779098e-08,
+                        -5.760115939779098e-08,
+                        0.7071067690849304
+                    ],
+                    "WorldScale": [
+                        5.730817794799805,
+                        7.647622585296631,
+                        0.4999998211860657
+                    ],
+                    "LocalTranslation": [
+                        0.36086273193359375,
+                        4.763885498046875,
+                        1.639136791229248
+                    ],
+                    "LocalRotation": [
+                        -0.7071067690849304,
+                        -5.760116295050466e-08,
+                        -5.760115939779098e-08,
+                        0.7071068286895752
+                    ],
+                    "LocalScale": [
+                        5.730817794799805,
+                        7.647622585296631,
+                        0.4999998211860657
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                },
+                "StaticMesh": {
+                    "Handle": 5280275259340444489,
+                    "MaterialOverrides": [
+                        0
+                    ]
+                }
+            },
+            {
+                "ID": 3703178042254976814,
+                "Name": "Cube (4)",
+                "Type": "Node | Mesh",
+                "Parent": 18438998217337774987,
+                "Order": 3,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.36086273193359375,
+                        -0.12536001205444336,
+                        1.6391364336013794
+                    ],
+                    "WorldRotation": [
+                        -0.7071067690849304,
+                        -5.760115939779098e-08,
+                        -5.760115939779098e-08,
+                        0.7071067690849304
+                    ],
+                    "WorldScale": [
+                        5.730817794799805,
+                        7.647622585296631,
+                        0.4999998211860657
+                    ],
+                    "LocalTranslation": [
+                        0.36086273193359375,
+                        -0.12536001205444336,
+                        1.6391364336013794
+                    ],
+                    "LocalRotation": [
+                        -0.7071067690849304,
+                        -5.760116295050466e-08,
+                        -5.760115939779098e-08,
+                        0.7071068286895752
+                    ],
+                    "LocalScale": [
+                        5.730817794799805,
+                        7.647622585296631,
+                        0.4999998211860657
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                },
+                "StaticMesh": {
+                    "Handle": 5280275259340444489,
+                    "MaterialOverrides": [
+                        0
+                    ]
+                }
+            },
+            {
+                "ID": 15439944051713179267,
+                "Name": "Cube (1)",
+                "Type": "Node | Mesh",
+                "Parent": 18438998217337774987,
+                "Order": 4,
+                "Transform": {
+                    "WorldTranslation": [
+                        2.8608627319335938,
+                        2.5,
+                        1.6391372680664063
+                    ],
+                    "WorldRotation": [
+                        5.619579468429947e-08,
+                        -0.7071067094802856,
+                        5.6195787578872114e-08,
+                        0.7071068286895752
+                    ],
+                    "WorldScale": [
+                        7.499999523162842,
+                        4.921875,
+                        0.4999999701976776
+                    ],
+                    "LocalTranslation": [
+                        2.8608627319335938,
+                        2.5,
+                        1.6391372680664063
+                    ],
+                    "LocalRotation": [
+                        5.619579468429947e-08,
+                        -0.7071067690849304,
+                        5.619579468429947e-08,
+                        0.7071067690849304
+                    ],
+                    "LocalScale": [
+                        7.5,
+                        4.921875,
+                        0.5
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                },
+                "StaticMesh": {
+                    "Handle": 5280275259340444489,
+                    "MaterialOverrides": [
+                        9307415062734769311
+                    ]
+                }
+            },
+            {
+                "ID": 9587272339072052951,
+                "Name": "Cube",
+                "Type": "Node | Mesh",
+                "Parent": 18438998217337774987,
+                "Order": 5,
+                "Transform": {
+                    "WorldTranslation": [
+                        -0.6828362941741943,
+                        0.7037943601608276,
+                        0.6297390460968018
+                    ],
+                    "WorldRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "WorldScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ],
+                    "LocalTranslation": [
+                        -0.6828362941741943,
+                        0.7037943601608276,
+                        0.6297390460968018
+                    ],
+                    "LocalRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "LocalScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                },
+                "StaticMesh": {
+                    "Handle": 5280275259340444489
+                }
+            },
+            {
+                "ID": 5868149156153215481,
+                "Name": "Cube (5)",
+                "Type": "Node | Mesh",
+                "Parent": 18438998217337774987,
+                "Order": 6,
+                "Transform": {
+                    "WorldTranslation": [
+                        1.1032450199127197,
+                        1.1277942657470703,
+                        1.1617130041122437
+                    ],
+                    "WorldRotation": [
+                        0.0,
+                        0.28402528166770935,
+                        0.0,
+                        0.9588167667388916
+                    ],
+                    "WorldScale": [
+                        1.3865132331848145,
+                        1.9331262111663818,
+                        1.3860000371932983
+                    ],
+                    "LocalTranslation": [
+                        1.1032450199127197,
+                        1.1277942657470703,
+                        1.1617130041122437
+                    ],
+                    "LocalRotation": [
+                        0.0,
+                        0.28402528166770935,
+                        0.0,
+                        0.9588167667388916
+                    ],
+                    "LocalScale": [
+                        1.3865132331848145,
+                        1.9331262111663818,
+                        1.3860000371932983
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": true,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                },
+                "StaticMesh": {
+                    "Handle": 5280275259340444489
+                }
+            },
+            {
+                "ID": 14285714285714285701,
+                "Name": "Ceiling Emissive Panel",
+                "Type": "Node | Mesh",
+                "Parent": 18438998217337774987,
+                "Order": 7,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.36000001430511475,
+                        4.46999979019165,
+                        1.7999999523162842
+                    ],
+                    "WorldRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "WorldScale": [
+                        1.7999999523162842,
+                        0.07999999821186066,
+                        1.7999999523162842
+                    ],
+                    "LocalTranslation": [
+                        0.36000001430511475,
+                        4.46999979019165,
+                        1.7999999523162842
+                    ],
+                    "LocalRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "LocalScale": [
+                        1.7999999523162842,
+                        0.07999999821186066,
+                        1.7999999523162842
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": false,
+                    "ReceiveShadow": false,
+                    "ContributeGI": true,
+                    "ReceiveGI": true
+                },
+                "StaticMesh": {
+                    "Handle": 5280275259340444489,
+                    "MaterialOverrides": [
+                        884659580003189669
+                    ]
+                }
+            },
+            {
+                "ID": 14285714285714285702,
+                "Name": "Ceiling Point Light",
+                "Type": "Node",
+                "Parent": 0,
+                "Order": 1,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.36000001430511475,
+                        4.099999904632568,
+                        1.2999999523162842
+                    ],
+                    "WorldRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "WorldScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ],
+                    "LocalTranslation": [
+                        0.36000001430511475,
+                        4.099999904632568,
+                        1.2999999523162842
+                    ],
+                    "LocalRotation": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "LocalScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": true,
+                    "ReceiveShadow": false,
+                    "ContributeGI": true,
+                    "ReceiveGI": false
+                },
+                "PointLight": {
+                    "Color": [
+                        1.0,
+                        0.9399999976158142,
+                        0.8500000238418579,
+                        1.0
+                    ],
+                    "Intensity": 14.0,
+                    "Range": 14.0,
+                    "Enabled": true,
+                    "BakeIndirect": true,
+                    "ConstantAttenuation": 1.0,
+                    "LinearAttenuation": 0.2199999988079071,
+                    "QuadraticAttenuation": 0.20000000298023224,
+                    "CastShadow": true,
+                    "BakeStaticShadow": false,
+                    "SoftShadows": true,
+                    "ShadowStrength": 1.0,
+                    "ShadowBias": 0.014999999664723873,
+                    "PCFRadius": 0.019999999552965164
+                }
+            },
+            {
+                "ID": 14285714285714285703,
+                "Name": "Main Camera",
+                "Type": "Node | Camera",
+                "Parent": 0,
+                "Order": 2,
+                "Transform": {
+                    "WorldTranslation": [
+                        0.36000001430511475,
+                        2.25,
+                        -5.199999809265137
+                    ],
+                    "WorldRotation": [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    "WorldScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ],
+                    "LocalTranslation": [
+                        0.36000001430511475,
+                        2.25,
+                        -5.199999809265137
+                    ],
+                    "LocalRotation": [
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0
+                    ],
+                    "LocalScale": [
+                        1.0,
+                        1.0,
+                        1.0
+                    ]
+                },
+                "Rendering": {
+                    "Visible": true,
+                    "Mobility": 0,
+                    "CastShadow": false,
+                    "ReceiveShadow": false,
+                    "ContributeGI": false,
+                    "ReceiveGI": false
+                },
+                "Camera": {
+                    "ProjectionType": 1,
+                    "AspectRatioPreset": 0,
+                    "OrthoSize": 10.0,
+                    "NearClip": 0.10000000149011612,
+                    "FarClip": 200.0,
+                    "Fov": 55.0,
+                    "Primary": true,
+                    "Lens": {
+                        "EnabledDOF": false,
+                        "FocalLength": 120.0,
+                        "FocalDistance": 5.5,
+                        "FStop": 1.399999976158142,
+                        "FocusRange": 5.0,
+                        "BlurAmount": 1.0
+                    },
+                    "PostProcessing": {
+                        "EnableVignette": false,
+                        "EnableChromAb": false,
+                        "EnableBloom": false,
+                        "EnableSSAO": true,
+                        "DebugSSAO": false,
+                        "BloomIntensity": 1.5,
+                        "BloomThreshold": 0.8500000238418579,
+                        "BloomKnee": 0.5,
+                        "BloomRadius": 1.0,
+                        "BloomIterations": 6,
+                        "VignetteRadius": 1.100000023841858,
+                        "VignetteSoftness": 0.699999988079071,
+                        "VignetteIntensity": 0.800000011920929,
+                        "VignetteColor": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "ChromAbAmount": 0.0010000000474974513,
+                        "ChromAbRadial": 0.10000000149011612,
+                        "AoMode": 2,
+                        "AoRadius": 0.6499999761581421,
+                        "AoBias": 0.02500000037252903,
+                        "AoIntensity": 1.350000023841858,
+                        "AoPower": 1.0,
+                        "SampleMethod": 3,
+                        "TAABlendFactor": 0.10000000149011612,
+                        "MSAASampleCount": 4,
+                        "FXAASubPixelQuality": 1.0,
+                        "FXAAEdgeThreshold": 0.06300000101327896,
+                        "FXAAEdgeThresholdMin": 0.08330000191926956,
+                        "TonemapMode": 2,
+                        "UpscalingMode": 0,
+                        "UpscaleSharpness": 0.25,
+                        "RenderScale": 1.0,
+                        "ColorGrading": {
+                            "Enabled": true,
+                            "Exposure": 1.0,
+                            "Gamma": 2.200000047683716,
+                            "Temperature": 0.0,
+                            "Tint": 0.0,
+                            "Contrast": 1.0,
+                            "Saturation": 1.0,
+                            "Vibrance": 0.0,
+                            "Lift": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ],
+                            "GammaColor": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ],
+                            "Gain": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ],
+                            "LUTTextureHandle": 0,
+                            "LUTIntensity": 0.0
+                        },
+                        "AutoExposure": {
+                            "Enabled": false,
+                            "MinEV": -4.0,
+                            "MaxEV": 8.0,
+                            "AdaptSpeedUp": 3.0,
+                            "AdaptSpeedDown": 1.5,
+                            "ExposureCompensation": 0.0
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}

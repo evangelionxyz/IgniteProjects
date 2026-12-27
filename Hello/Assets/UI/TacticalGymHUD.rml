@@ -6,14 +6,23 @@
 <body>
     <div id="hud-root">
         <div id="top-bar">
-            <div class="title-badge">TACTICAL BOT GYM</div>
+            <div class="top-group">
+                <div class="title-badge">TACTICAL BOT GYM</div>
+                <div id="status-badge">READY</div>
+            </div>
             <div class="zone-strip">
                 <span class="zone-chip z1">W: Patrol &amp; Crowd</span>
                 <span class="zone-chip z2">N: Stealth &amp; Cover</span>
                 <span class="zone-chip z3">E: Locomotion &amp; IK</span>
                 <span class="zone-chip z4">S: Ragdoll Pit</span>
             </div>
-            <div id="status-badge">READY</div>
+            <div class="gym-actions">
+                <button id="btn-spawn-wave" class="gym-btn">+10 Bots</button>
+                <button id="btn-radial-impulse" class="gym-btn warn">Radial Impulse</button>
+                <button id="btn-toggle-barricade" class="gym-btn">Barricade</button>
+                <button id="btn-slow-mo" class="gym-btn">Slow-Mo 0.2x</button>
+                <button id="btn-reset-scene" class="gym-btn danger">Reset</button>
+            </div>
         </div>
 
         <div id="crosshair">
@@ -31,9 +40,9 @@
                 <span class="ctrl"><b>Space</b> Jump</span>
                 <span class="ctrl"><b>RMB</b> Aim</span>
                 <span class="ctrl"><b>LMB</b> Shoot</span>
-                <span class="ctrl"><b>G / F</b> Radial Shove</span>
-                <span class="ctrl"><b>B</b> Toggle Barricade</span>
-                <span class="ctrl"><b>T</b> Slow-Mo 0.2x</span>
+                <span class="ctrl"><b>G/F</b> Shove</span>
+                <span class="ctrl"><b>B</b> Barricade</span>
+                <span class="ctrl"><b>T</b> Slow-Mo</span>
             </div>
             <div class="telemetry-card">
                 <span id="bot-count">Bots: 12</span>

@@ -1,4 +1,4 @@
--- Tactical Bot Gym Director: handles GPUI Editor actions & Zone 1 dynamic NavMesh barricade
+-- Tactical Bot Gym Director: handles in-game RmlUI HUD actions & Zone 1 dynamic NavMesh barricade
 local script = {}
 
 local barricade_ent = nil
@@ -6,6 +6,22 @@ local barricade_obs_id = 0
 local barricade_active = false
 local barricade_origin = nil
 local wave_counter = 0
+local ui_bound = false
+local hud_widget = nil
+local hud_refresh_timer = 0.0
+
+local function count_bots()
+    local all = Ignite.GetEntitiesWith("BehaviorTree")
+    return all and #all or 0
+end
+
+local function update_hud_telemetry()
+    if not hud_widget then return end
+    hud_widget:set_text("bot-count", "Bots: " .. tostring(count_bots()))
+    local scale = Ignite.Scene.GetTimeScale()
+    hud_widget:set_text("slowmo-pill", string.format("%.1fx", scale))
+    hud_widget:set_text("btn-slow-mo", (scale < 0.5) and "Slow-Mo: ON" or "Slow-Mo 0.2x")
+end
 
 local function set_barricade_state(active)
     barricade_active = active
@@ -33,6 +49,9 @@ local function set_barricade_state(active)
             end
         end
     end
+    if hud_widget then
+        hud_widget:set_text("btn-toggle-barricade", active and "Barricade: ON" or "Barricade")
+    end
     Ignite.Log("[GymDirector] MovingBarricade active=" .. tostring(active) .. " obsId=" .. tostring(barricade_obs_id))
 end
 
@@ -55,7 +74,45 @@ local function spawn_bot_wave(count)
             end
         end
     end
+    if hud_widget then
+        hud_widget:set_text("status-badge", "WAVE #" .. tostring(wave_counter))
+    end
+    update_hud_telemetry()
     Ignite.Log("[GymDirector] Spawned wave #" .. tostring(wave_counter) .. " (" .. tostring(count) .. " bots)")
+end
+
+local function bind_hud_controls()
+    if ui_bound then return end
+    local player = Ignite.FindEntityByName("Player")
+    if not player or not player:is_valid() or not player:has_component("Widget") then
+        return
+    end
+    hud_widget = player:get_component("Widget")
+    hud_widget:on_click("btn-spawn-wave", function()
+        spawn_bot_wave(10)
+    end)
+    hud_widget:on_click("btn-radial-impulse", function()
+        if _G.GymTriggerRadialImpulse then
+            _G.GymTriggerRadialImpulse(Ignite.Vec3(0.0, 1.0, 0.0), 45.0, 85.0)
+        end
+        hud_widget:set_text("status-badge", "IMPULSE")
+    end)
+    hud_widget:on_click("btn-toggle-barricade", function()
+        set_barricade_state(not barricade_active)
+    end)
+    hud_widget:on_click("btn-slow-mo", function()
+        local cur = Ignite.Scene.GetTimeScale()
+        Ignite.Scene.SetTimeScale((cur < 0.5) and 1.0 or 0.2)
+        update_hud_telemetry()
+    end)
+    hud_widget:on_click("btn-reset-scene", function()
+        Ignite.Scene.SetTimeScale(1.0)
+        set_barricade_state(false)
+        hud_widget:set_text("status-badge", "RESET")
+        update_hud_telemetry()
+    end)
+    ui_bound = true
+    update_hud_telemetry()
 end
 
 function script.on_create(entity)
@@ -64,30 +121,17 @@ function script.on_create(entity)
         set_barricade_state(not barricade_active)
     end
     set_barricade_state(false)
+    bind_hud_controls()
 end
 
 function script.on_update(entity, dt)
-    -- Drain actions pushed from the GPUI Editor AI Debug toolbar popover
-    local act = Ignite.Scene.PopGymAction()
-    while act do
-        if act == "spawn_wave" then
-            Ignite.Log("[GymDirector] Popped action: spawn_wave")
-            spawn_bot_wave(10)
-        elseif act == "radial_impulse" then
-            Ignite.Log("[GymDirector] Popped action: radial_impulse")
-            if _G.GymTriggerRadialImpulse then
-                _G.GymTriggerRadialImpulse(Ignite.Vec3(0.0, 1.0, 0.0), 45.0, 85.0)
-            else
-                Ignite.LogWarn("[GymDirector] _G.GymTriggerRadialImpulse is not registered")
-            end
-        elseif act == "toggle_barricade" then
-            Ignite.Log("[GymDirector] Popped action: toggle_barricade")
-            set_barricade_state(not barricade_active)
-        elseif act == "reset_scene" then
-            Ignite.Log("[GymDirector] Popped action: reset_scene")
-            Ignite.Scene.SetTimeScale(1.0)
-        end
-        act = Ignite.Scene.PopGymAction()
+    if not ui_bound then
+        bind_hud_controls()
+    end
+    hud_refresh_timer = hud_refresh_timer + dt
+    if hud_refresh_timer >= 0.25 then
+        hud_refresh_timer = 0.0
+        update_hud_telemetry()
     end
 end
 

@@ -52,6 +52,11 @@
                 "Filepath": "Assets/Characters/TacticalBot/Y Bot.skmesh"
             },
             {
+                "Handle": 884659580003189669,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/SCGI_CeilingLight.ixmat"
+            },
+            {
                 "Handle": 930100633782765035,
                 "Type": "SkeletalAnimation",
                 "Filepath": "Assets/Characters/TacticalBot/pistol_walk_backward.ixanim"
@@ -542,6 +547,11 @@
                 "Filepath": "Scripts/GymPlayerController.lua"
             },
             {
+                "Handle": 9307415062734769311,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/RED.ixmat"
+            },
+            {
                 "Handle": 9314408695578601251,
                 "Type": "SkeletalAnimation",
                 "Filepath": "Assets/Characters/TacticalBot/pistol_strafe_left.ixanim"
@@ -765,6 +775,11 @@
                 "Handle": 12182522038947470230,
                 "Type": "Material",
                 "Filepath": "Assets/Sponza/Material_18.ixmat"
+            },
+            {
+                "Handle": 12239371976475872222,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/GREEN.ixmat"
             },
             {
                 "Handle": 12263542517293352764,
@@ -992,6 +1007,11 @@
                 "Filepath": "Assets/Characters/TacticalBot/pistol_strafe_left.ixanim"
             },
             {
+                "Handle": 17057982248403011518,
+                "Type": "Scene",
+                "Filepath": "Assets/Scenes/SCGI_Test.ixscene"
+            },
+            {
                 "Handle": 17079275807141609822,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_44.png"
@@ -1015,6 +1035,11 @@
                 "Handle": 17939699747549790000,
                 "Type": "Texture",
                 "Filepath": "Assets/Sponza/embedded_texture_31.png"
+            },
+            {
+                "Handle": 17947894908250733440,
+                "Type": "Material",
+                "Filepath": "Assets/Materials/BLUE.ixmat"
             },
             {
                 "Handle": 18132988410578755032,
