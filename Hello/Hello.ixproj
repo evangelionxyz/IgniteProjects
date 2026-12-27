@@ -5,7 +5,7 @@
         "AssetPath": "Assets",
         "ScriptsPath": "Scripts",
         "AssetRegistry": "AssetRegistry.ixreg",
-        "DefaultSceneHandle": 9766981247364555382,
+        "DefaultSceneHandle": 17057982248403011518,
         "Configuration": "Debug",
         "Physics": {
             "Gravity": [
@@ -95,6 +95,12 @@
         "Editor": {
             "UndoHistoryLimit": 200,
             "RecordSelectionUndo": true
+        },
+        "Navigation": {
+            "DefaultLayerMask": 4294967295,
+            "StaticOnly": true,
+            "SkipSensors": true,
+            "IncludeWithoutRigidbody": true
         }
     }
 }

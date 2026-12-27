@@ -1,0 +1,11 @@
+{
+    "AssetRegistry": {
+        "Assets": [
+            {
+                "Handle": 3296392148241150526,
+                "Type": "Scene",
+                "Filepath": "Assets/Scenes/Default.ixscene"
+            }
+        ]
+    }
+}

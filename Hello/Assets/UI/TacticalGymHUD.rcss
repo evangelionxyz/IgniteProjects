@@ -5,6 +5,7 @@ body {
     padding: 0;
     font-family: "Geist";
     color: #e6ecf5;
+    box-sizing: border-box;
 }
 
 #hud-root {
@@ -13,43 +14,59 @@ body {
     top: 0;
     width: 100%;
     height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 12px 14px;
     pointer-events: none;
+    box-sizing: border-box;
 }
 
 #top-bar {
-    position: absolute;
-    top: 14px;
-    left: 18px;
-    right: 18px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.top-group {
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: space-between;
+    gap: 8px;
+    flex-shrink: 0;
 }
 
 .title-badge {
-    padding: 8px 16px;
+    padding: 6px 12px;
     background-color: rgba(12, 18, 28, 225);
-    border: 2px rgba(64, 180, 255, 200);
-    border-radius: 6px;
-    font-size: 22px;
+    border: 1px rgba(64, 180, 255, 200);
+    border-radius: 5px;
+    font-size: 14px;
     font-weight: bold;
-    letter-spacing: 1px;
+    letter-spacing: 0.5px;
     color: #82d4ff;
+    white-space: nowrap;
 }
 
 .zone-strip {
     display: flex;
     flex-direction: row;
-    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
 }
 
 .zone-chip {
-    padding: 6px 12px;
-    border-radius: 5px;
-    font-size: 17px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
     background-color: rgba(12, 18, 28, 210);
     border: 1px rgba(255, 255, 255, 65);
+    white-space: nowrap;
 }
 
 .zone-chip.z1 { color: #56e3ff; border-color: rgba(86, 227, 255, 160); }
@@ -58,13 +75,51 @@ body {
 .zone-chip.z4 { color: #ff8052; border-color: rgba(255, 128, 82, 160); }
 
 #status-badge {
-    padding: 8px 16px;
+    padding: 6px 10px;
     background-color: rgba(12, 18, 28, 225);
-    border: 2px rgba(110, 255, 141, 180);
-    border-radius: 6px;
-    font-size: 20px;
+    border: 1px rgba(110, 255, 141, 180);
+    border-radius: 5px;
+    font-size: 13px;
     font-weight: bold;
     color: #7aff99;
+    white-space: nowrap;
+}
+
+.gym-actions {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    pointer-events: auto;
+}
+
+.gym-btn {
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #e6ecf5;
+    background-color: rgba(26, 40, 62, 230);
+    border: 1px rgba(116, 204, 255, 140);
+    cursor: pointer;
+    white-space: nowrap;
+    pointer-events: auto;
+}
+
+.gym-btn:hover {
+    background-color: rgba(45, 76, 120, 240);
+    border-color: rgba(130, 212, 255, 230);
+}
+
+.gym-btn.warn {
+    border-color: rgba(255, 209, 86, 165);
+    color: #ffd156;
+}
+
+.gym-btn.danger {
+    border-color: rgba(255, 128, 82, 165);
+    color: #ff9c78;
 }
 
 #crosshair {
@@ -97,25 +152,26 @@ body {
 .ch-v-b { left: 11px; bottom: 1px; width: 2px; height: 6px; }
 
 #bottom-bar {
-    position: absolute;
-    bottom: 14px;
-    left: 18px;
-    right: 18px;
+    width: 100%;
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
+    gap: 8px;
 }
 
 .controls-card, .telemetry-card {
-    padding: 8px 16px;
+    padding: 6px 10px;
     background-color: rgba(12, 18, 28, 225);
     border: 1px rgba(255, 255, 255, 70);
-    border-radius: 6px;
-    font-size: 17px;
+    border-radius: 5px;
+    font-size: 12px;
     display: flex;
     flex-direction: row;
-    gap: 14px;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
 }
 
 .ctrl b {
@@ -125,4 +181,18 @@ body {
 #slowmo-pill {
     color: #ffd156;
     font-weight: bold;
+}
+
+@media (max-width: 900px) {
+    .zone-strip {
+        display: none;
+    }
+    .title-badge {
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+    .controls-card, .telemetry-card {
+        font-size: 11px;
+        gap: 6px;
+    }
 }
