@@ -17,7 +17,7 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 12px 14px;
+    padding: 12dp 14dp;
     pointer-events: none;
     box-sizing: border-box;
 }
@@ -26,44 +26,23 @@ body {
     width: 100%;
     display: flex;
     flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
     justify-content: space-between;
-    gap: 8px;
+    gap: 8dp;
 }
 
-.top-group {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 8px;
-    flex-shrink: 0;
-}
-
-.title-badge {
-    padding: 6px 12px;
-    background-color: rgba(12, 18, 28, 225);
-    border: 1px rgba(64, 180, 255, 200);
-    border-radius: 5px;
-    font-size: 14px;
-    font-weight: bold;
-    letter-spacing: 0.5px;
-    color: #82d4ff;
-    white-space: nowrap;
-}
 
 .zone-strip {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
-    gap: 6px;
+    gap: 6dp;
 }
 
 .zone-chip {
-    padding: 4px 8px;
-    border-radius: 4px;
-    font-size: 12px;
+    padding: 4dp 8dp;
+    border-radius: 4dp;
+    font-size: 12dp;
     background-color: rgba(12, 18, 28, 210);
     border: 1px rgba(255, 255, 255, 65);
     white-space: nowrap;
@@ -75,11 +54,11 @@ body {
 .zone-chip.z4 { color: #ff8052; border-color: rgba(255, 128, 82, 160); }
 
 #status-badge {
-    padding: 6px 10px;
+    padding: 6dp 10dp;
     background-color: rgba(12, 18, 28, 225);
     border: 1px rgba(110, 255, 141, 180);
-    border-radius: 5px;
-    font-size: 13px;
+    border-radius: 5dp;
+    font-size: 13dp;
     font-weight: bold;
     color: #7aff99;
     white-space: nowrap;
@@ -87,57 +66,48 @@ body {
 
 .gym-actions {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     flex-wrap: wrap;
-    align-items: center;
-    gap: 6px;
+    text-align: center;
+    align-items: start;
+    gap: 6dp;
     pointer-events: auto;
 }
 
 .gym-btn {
-    padding: 5px 10px;
-    border-radius: 4px;
-    font-size: 12px;
+    padding: 5dp 10dp;
+    border-radius: 4dp;
+    font-size: 12dp;
     font-weight: bold;
-    color: #e6ecf5;
-    background-color: rgba(26, 40, 62, 230);
-    border: 1px rgba(116, 204, 255, 140);
+    color: #FFFFFF;
+    background-color: rgba(20, 20, 20, 230);
+    border: 2px rgba(100, 100, 100, 230);
     cursor: pointer;
     white-space: nowrap;
     pointer-events: auto;
 }
 
 .gym-btn:hover {
-    background-color: rgba(45, 76, 120, 240);
-    border-color: rgba(130, 212, 255, 230);
-}
-
-.gym-btn.warn {
-    border-color: rgba(255, 209, 86, 165);
-    color: #ffd156;
-}
-
-.gym-btn.danger {
-    border-color: rgba(255, 128, 82, 165);
-    color: #ff9c78;
+    background-color: rgba(45, 45, 45, 240);
+    border-color: rgba(212, 212, 212, 230);
 }
 
 #crosshair {
     position: absolute;
     left: 50%;
     top: 50%;
-    width: 24px;
-    height: 24px;
-    margin-left: -12px;
-    margin-top: -12px;
+    width: 24dp;
+    height: 24dp;
+    margin-left: -12dp;
+    margin-top: -12dp;
 }
 
 .ch-dot {
     position: absolute;
-    left: 11px;
-    top: 11px;
-    width: 2px;
-    height: 2px;
+    left: 11dp;
+    top: 11dp;
+    width: 2dp;
+    height: 2dp;
     background-color: rgba(255, 255, 255, 235);
 }
 
@@ -146,10 +116,10 @@ body {
     background-color: rgba(116, 204, 255, 215);
 }
 
-.ch-h-l { left: 1px; top: 11px; width: 6px; height: 2px; }
-.ch-h-r { right: 1px; top: 11px; width: 6px; height: 2px; }
-.ch-v-t { left: 11px; top: 1px; width: 2px; height: 6px; }
-.ch-v-b { left: 11px; bottom: 1px; width: 2px; height: 6px; }
+.ch-h-l { left: 1dp; top: 11dp; width: 6dp; height: 2dp; }
+.ch-h-r { right: 1dp; top: 11dp; width: 6dp; height: 2dp; }
+.ch-v-t { left: 11dp; top: 1dp; width: 2dp; height: 6dp; }
+.ch-v-b { left: 11dp; bottom: 1dp; width: 2dp; height: 6dp; }
 
 #bottom-bar {
     width: 100%;
@@ -158,24 +128,24 @@ body {
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 8px;
+    gap: 8dp;
 }
 
 .controls-card, .telemetry-card {
-    padding: 6px 10px;
+    padding: 6dp 10dp;
     background-color: rgba(12, 18, 28, 225);
     border: 1px rgba(255, 255, 255, 70);
-    border-radius: 5px;
-    font-size: 12px;
+    border-radius: 5dp;
+    font-size: 12dp;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
-    gap: 10px;
+    gap: 10dp;
 }
 
 .ctrl b {
-    color: #74ccff;
+    color: rgba(212, 212, 0, 255);
 }
 
 #slowmo-pill {
@@ -188,11 +158,11 @@ body {
         display: none;
     }
     .title-badge {
-        font-size: 12px;
-        padding: 4px 8px;
+        font-size: 12dp;
+        padding: 4dp 8dp;
     }
     .controls-card, .telemetry-card {
-        font-size: 11px;
-        gap: 6px;
+        font-size: 11dp;
+        gap: 6dp;
     }
 }

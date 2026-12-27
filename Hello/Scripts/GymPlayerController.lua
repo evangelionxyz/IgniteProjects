@@ -129,8 +129,8 @@ function script.on_update(entity, dt)
 
     if Ignite.Input.IsKeyPressed(Ignite.Key.W) then move = move + fwd end
     if Ignite.Input.IsKeyPressed(Ignite.Key.S) then move = move - fwd end
-    if Ignite.Input.IsKeyPressed(Ignite.Key.D) then move = move + right end
-    if Ignite.Input.IsKeyPressed(Ignite.Key.A) then move = move - right end
+    if Ignite.Input.IsKeyPressed(Ignite.Key.D) then move = move - right end
+    if Ignite.Input.IsKeyPressed(Ignite.Key.A) then move = move + right end
 
     if move:length() > 0.01 then
         move = move:normalized() * speed
